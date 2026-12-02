@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-02T14:18:24+00:00",
- "count": 770,
+ "updatedAt": "2026-12-02T17:56:51+00:00",
+ "count": 773,
  "races": [
   {
    "name": "XVI Carrera Urbana Sierra de Líjar",
@@ -1576,7 +1576,7 @@
    "source": "https://sportplan.es/es/events/media-maraton-villa-de-san-javier-san-javier-2026-12-01-21k",
    "checkedAt": "2026-12-01",
    "nosite": true,
-   "revisada": "2026-12-02T14:17+00:00",
+   "revisada": "2026-12-02T17:56+00:00",
    "mediaChecked": "2026-11-26",
    "resultadosAt": "2026-12-02"
   },
@@ -1602,7 +1602,7 @@
    "regResolved": "2026-12-02",
    "inscripcionAt": "2026-12-02",
    "regChecked": "2026-12-02",
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "mediaChecked": "2026-11-26",
    "banner": "https://www.k42canarias.com/nueva/wp-content/uploads/2026/10/Cartel-3-724x1024.jpeg",
    "bannerScore": 10,
@@ -1635,7 +1635,7 @@
    "source": "https://sportplan.es/es/events/carrera-nocturna-de-camas-camas-sevilla-es-2026-12-04",
    "checkedAt": "2026-12-02",
    "nosite": true,
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "mediaChecked": "2026-11-26"
   },
   {
@@ -1663,12 +1663,12 @@
    "inscripcionAt": "2026-12-02",
    "inscripcion": "abierta",
    "regChecked": "2026-12-02",
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "changedAt": "2026-12-02",
    "mediaChecked": "2026-11-22",
    "kmRevisar": "",
    "cambio": {
-    "t": "2026-12-02T14:07+00:00",
+    "t": "2026-12-02T17:50+00:00",
     "c": [
      "time"
     ]
@@ -1705,7 +1705,7 @@
    "alt": [
     "https://running.life/en/event/lanzarote-international-marathon"
    ],
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "mediaChecked": "2026-11-22",
    "kmRevisar": "",
    "checkedAt": "2026-12-02",
@@ -1775,7 +1775,7 @@
    "official": true,
    "url": "https://www.321go.es/Carrera/Detail/596-los5kmdeloscallos2026",
    "addedAt": "2026-11-06",
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "mediaChecked": "2026-11-21",
    "cambio": {
     "t": "2026-11-29T14:07+00:00",
@@ -1820,7 +1820,7 @@
    "official": true,
    "url": "https://www.alcanzatumeta.es/xxxii-carrera-popular-estacion-del-puerto-lumbreras-2026",
    "addedAt": "2026-11-09",
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "checkedAt": "2026-12-02",
    "nosite": false,
    "regulation": "https://alcanzatumeta.es/uploads/Reglamento/d8906a14ca81173cf1c62620bb24972014347c187300a241.pdf",
@@ -1942,7 +1942,7 @@
    "official": true,
    "url": "https://www.carreirasgalegas.com/events/i-carreira-das-empresas-santiago-de-compostela/qjyNkklK",
    "addedAt": "2026-10-24",
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "nosite": false,
    "mediaChecked": "2026-11-23",
    "inscripcionAt": "2026-12-02",
@@ -1965,7 +1965,7 @@
    "source": "https://sportplan.es/es/events/carrera-popular-corre-con-tu-medico-salamanca-es-2026-12-05",
    "checkedAt": "2026-12-02",
    "nosite": true,
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "mediaChecked": "2026-11-26"
   },
   {
@@ -1982,7 +1982,7 @@
    "source": "https://sportplan.es/es/events/carrera-popular-palma-del-rio-palma-del-rio-cordoba-es-2026-12-05",
    "checkedAt": "2026-12-02",
    "nosite": true,
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "mediaChecked": "2026-11-26"
   },
   {
@@ -2211,7 +2211,7 @@
    "source": "https://sportplan.es/es/events/carrera-popular-dia-de-la-constitucion-totana-murcia-es-2026-12-06",
    "checkedAt": "2026-11-19",
    "nosite": false,
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "alt": [
     "https://running.life/en/event/carrera-popular-dia-de-la-constitucion-totana"
    ],
@@ -2227,7 +2227,7 @@
    ],
    "changedAt": "2026-11-24",
    "cambio": {
-    "t": "2026-12-02T14:07+00:00",
+    "t": "2026-12-02T17:50+00:00",
     "c": [
      "route"
     ]
@@ -4424,7 +4424,7 @@
    "official": true,
    "url": "https://carrerasciudadreal.es/evento/10k-translogistica-daimiel-2026/",
    "addedAt": "2026-11-01",
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "checkedAt": "2026-11-25",
    "nosite": false,
    "regResolved": "2026-11-25",
@@ -4435,7 +4435,7 @@
    "km": "10 km",
    "inscripcionAt": "2026-12-02",
    "cambio": {
-    "t": "2026-12-02T14:07+00:00",
+    "t": "2026-12-02T17:50+00:00",
     "c": [
      "route"
     ]
@@ -6019,7 +6019,7 @@
    "inscripcionAt": "2026-12-02",
    "regResolved": "2026-12-02",
    "regChecked": "2026-12-02",
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "route": "https://es.wikiloc.com/wikiloc/view.do?id=291061369",
    "alt": [
     "https://running.life/en/event/carrera-popular-de-navidad-de-soto-del-real"
@@ -6027,7 +6027,7 @@
    "checkedAt": "2026-12-01",
    "km": "11 km · 10 km",
    "cambio": {
-    "t": "2026-12-02T14:07+00:00",
+    "t": "2026-12-02T17:50+00:00",
     "c": [
      "banner"
     ]
@@ -6449,6 +6449,40 @@
     ]
    },
    "iaAt": "2026-11-28"
+  },
+  {
+   "name": "Carrera Popular Nocturna San Silvestre Ciudad de Jódar",
+   "date": "2026-12-19",
+   "time": "",
+   "city": "Jódar",
+   "region": "",
+   "distances": [
+    "5K"
+   ],
+   "price": "",
+   "source": "https://running.life/en/event/carrera-popular-nocturna-san-silvestre-ciudad-de-jodar",
+   "official_guess": "https://gccsportevents.es/index.php/atletismo-ruta-cross/xv-carrera-popular-nocturna-san-silvestre-ciudad-de-jodar",
+   "banner": "https://gccsportevents.es/images/com_eventbooking/cartelssjodar26.jpg",
+   "bannerScore": 9,
+   "id": "carrera-popular-nocturna-san-silvestre-ciudad-de-jodar-2026-1219",
+   "official": true,
+   "url": "https://gccsportevents.es/index.php/atletismo-ruta-cross/xv-carrera-popular-nocturna-san-silvestre-ciudad-de-jodar",
+   "addedAt": "2026-12-02",
+   "revisada": "2026-12-02T17:50+00:00",
+   "checkedAt": "2026-12-02",
+   "nosite": false,
+   "regulation": "https://gccsportevents.es/index.php/atletismo-ruta-cross/xv-carrera-popular-nocturna-san-silvestre-ciudad-de-jodar",
+   "regResolved": "2026-12-02",
+   "regChecked": "2026-12-02",
+   "km": "5 km",
+   "mediaChecked": "2026-12-02",
+   "inscripcionAt": "2026-12-02",
+   "cambio": {
+    "t": "2026-12-02T17:50+00:00",
+    "c": [
+     "nueva"
+    ]
+   }
   },
   {
    "name": "Carrera Popular Venta de Baños",
@@ -10622,7 +10656,7 @@
    "official": true,
    "url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8985",
    "addedAt": "2026-11-03",
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "checkedAt": "2026-12-01",
    "nosite": false,
    "signup": true,
@@ -10632,7 +10666,7 @@
    "km": "5 km",
    "inscripcionAt": "2026-12-02",
    "cambio": {
-    "t": "2026-12-02T14:07+00:00",
+    "t": "2026-12-02T17:50+00:00",
     "c": [
      "banner"
     ]
@@ -10703,14 +10737,14 @@
    "official": true,
    "url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8976",
    "addedAt": "2026-10-27",
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "checkedAt": "2026-12-01",
    "nosite": false,
    "signup": true,
    "km": "10 km · 5 km · 4 km",
    "inscripcionAt": "2026-12-02",
    "cambio": {
-    "t": "2026-12-02T14:07+00:00",
+    "t": "2026-12-02T17:50+00:00",
     "c": [
      "banner"
     ]
@@ -13018,12 +13052,12 @@
    "bannerScore": 4,
    "inscripcionAt": "2026-12-02",
    "regChecked": "2026-12-02",
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "mediaChecked": "2026-10-24",
    "route": "https://sansilvestretoledana.es/wp-content/uploads/2025/08/Plano-recorrido-1030x957.jpg",
    "kmRevisar": "",
    "cambio": {
-    "t": "2026-12-02T14:07+00:00",
+    "t": "2026-12-02T17:50+00:00",
     "c": [
      "time"
     ]
@@ -13181,7 +13215,7 @@
    "alt": [
     "https://running.life/en/event/san-silvestre-manzanares-el-real"
    ],
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "signup": true,
    "regulation": "https://youevent.es/sport/.%5Cmultimedia%5Creglamentos%5CReglamentoXIISanSilvestreManzanareselReal.pdf",
    "regResolved": "2026-11-30",
@@ -13193,7 +13227,7 @@
    "changedAt": "2026-11-27",
    "inscripcionAt": "2026-12-02",
    "cambio": {
-    "t": "2026-12-02T14:07+00:00",
+    "t": "2026-12-02T17:50+00:00",
     "c": [
      "banner"
     ]
@@ -13466,13 +13500,13 @@
    "source": "https://sportplan.es/es/events/san-silvestre-alpedretena-alpedrete-madrid-es-2026-12-31",
    "checkedAt": "2026-11-27",
    "nosite": false,
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "alt": [
     "https://running.life/en/event/san-silvestre-solidaria-alpedretena"
    ],
    "official_guess": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8928",
    "cambio": {
-    "t": "2026-12-02T14:07+00:00",
+    "t": "2026-12-02T17:50+00:00",
     "c": [
      "banner"
     ]
@@ -19640,7 +19674,7 @@
    "official": true,
    "url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9040",
    "addedAt": "2026-11-18",
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "checkedAt": "2026-12-02",
    "nosite": false,
    "signup": true,
@@ -19650,7 +19684,7 @@
    "km": "7 km · 5 km",
    "inscripcionAt": "2026-11-26",
    "cambio": {
-    "t": "2026-12-02T14:07+00:00",
+    "t": "2026-12-02T17:50+00:00",
     "c": [
      "banner"
     ]
@@ -20874,12 +20908,12 @@
    "km": "10 km · 5 km",
    "changedAt": "2026-12-01",
    "inscripcionAt": "2026-12-02",
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "route": "https://es.wikiloc.com/wikiloc/view.do?id=241038100",
    "kmRevisar": "",
    "checkedAt": "2026-12-01",
    "cambio": {
-    "t": "2026-12-02T14:07+00:00",
+    "t": "2026-12-02T17:50+00:00",
     "c": [
      "banner"
     ]
@@ -21107,11 +21141,11 @@
    "bannerScore": 4,
    "inscripcionAt": "2026-12-02",
    "regChecked": "2026-12-02",
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "kmRevisar": "",
    "checkedAt": "2026-12-01",
    "cambio": {
-    "t": "2026-12-02T14:07+00:00",
+    "t": "2026-12-02T17:50+00:00",
     "c": [
      "route"
     ]
@@ -23155,6 +23189,40 @@
    "mediaChecked": "2026-11-28"
   },
   {
+   "name": "Cursa de la Dona de Cornella",
+   "date": "2027-02-28",
+   "time": "10:30",
+   "city": "Cornellà de Llobregat",
+   "region": "",
+   "distances": [
+    "5K"
+   ],
+   "price": "12 €",
+   "source": "https://running.life/en/event/cursa-de-la-dona-de-cornella",
+   "official_guess": "https://www.dreamrunners.org/11a-cursa-de-la-dona-dream-runners-cornella/",
+   "banner": "https://www.dreamrunners.org/wp-content/uploads/2026/01/260107_BANNER-WEB_610x356-px.jpg",
+   "bannerScore": 4,
+   "id": "cursa-de-la-dona-de-cornella-2027-0228",
+   "official": true,
+   "url": "https://www.dreamrunners.org/11a-cursa-de-la-dona-dream-runners-cornella/",
+   "addedAt": "2026-12-02",
+   "revisada": "2026-12-02T17:50+00:00",
+   "checkedAt": "2026-12-02",
+   "nosite": false,
+   "regulation": "https://www.dreamrunners.org/wp-content/uploads/2026/12/Reglament-11a-cursa-de-la-Dona-DR-Cornella%CC%80.pdf",
+   "regResolved": "2026-12-02",
+   "regChecked": "2026-12-02",
+   "km": "5 km",
+   "mediaChecked": "2026-12-02",
+   "inscripcionAt": "2026-12-02",
+   "cambio": {
+    "t": "2026-12-02T17:50+00:00",
+    "c": [
+     "nueva"
+    ]
+   }
+  },
+  {
    "name": "Cursa per la Pau i Antiracista",
    "date": "2027-02-28",
    "time": "11:45",
@@ -23252,7 +23320,7 @@
    "official": true,
    "url": "https://trcabrafeixet.com/bufavents.html",
    "addedAt": "2026-11-10",
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "checkedAt": "2026-12-01",
    "nosite": false,
    "regulation": "https://trcabrafeixet.com/assets/Resultats%20Bufavents/I%20edici%C3%B3%20Classificacions/classificacio-bufavents-2025-absoluta.pdf",
@@ -23262,7 +23330,7 @@
    "km": "21,097 km · 16 km · 12 km",
    "inscripcionAt": "2026-11-26",
    "cambio": {
-    "t": "2026-12-02T14:07+00:00",
+    "t": "2026-12-02T17:50+00:00",
     "c": [
      "route"
     ]
@@ -23435,9 +23503,9 @@
    "official": true,
    "url": "https://www.mitjaterrassa.org/",
    "addedAt": "2026-11-10",
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "cambio": {
-    "t": "2026-12-02T14:07+00:00",
+    "t": "2026-12-02T17:50+00:00",
     "c": [
      "route"
     ]
@@ -24527,6 +24595,42 @@
    }
   },
   {
+   "name": "Carrera Nocturna de las Cuestas” Camarena",
+   "date": "2027-03-13",
+   "time": "",
+   "city": "Camarena",
+   "region": "Castilla-La Mancha",
+   "distances": [
+    "5,1K"
+   ],
+   "price": "3–10 €",
+   "source": "https://sportmaniacs.com/es/races/carrera-nocturna-de-las-cuestasrdquo-camarena-2027",
+   "official_guess": "https://sportmaniacs.com/es/races/carrera-nocturna-de-las-cuestasrdquo-camarena-2027",
+   "banner": "https://s3.eu-west-1.amazonaws.com/sm-fotos.sportmaniacs.com/back/resize/960x0x0_cartel%20camarena%202027.png",
+   "bannerScore": 9,
+   "id": "carrera-nocturna-de-las-cuestas-camarena-2027-0313",
+   "official": true,
+   "url": "https://sportmaniacs.com/es/services/inscription/carrera-nocturna-de-las-cuestasrdquo-camarena-2027",
+   "addedAt": "2026-12-02",
+   "revisada": "2026-12-02T17:50+00:00",
+   "checkedAt": "2026-12-02",
+   "nosite": false,
+   "signup": true,
+   "regulation": "https://sportmaniacs.com/es/services/inscription/carrera-nocturna-de-las-cuestasrdquo-camarena-2027",
+   "regResolved": "2026-12-02",
+   "regChecked": "2026-12-02",
+   "km": "5,06 km",
+   "mediaChecked": "2026-12-02",
+   "inscripcionAt": "2026-12-02",
+   "inscripcion": "abierta",
+   "cambio": {
+    "t": "2026-12-02T17:50+00:00",
+    "c": [
+     "nueva"
+    ]
+   }
+  },
+  {
    "name": "Refugis de Pedra",
    "date": "2027-03-13",
    "time": "",
@@ -24717,9 +24821,9 @@
    "official": true,
    "url": "https://mediamaratonzaragoza.com/",
    "addedAt": "2026-11-24",
-   "revisada": "2026-12-02T14:07+00:00",
+   "revisada": "2026-12-02T17:50+00:00",
    "cambio": {
-    "t": "2026-12-02T14:07+00:00",
+    "t": "2026-12-02T17:50+00:00",
     "c": [
      "route"
     ]
@@ -25576,17 +25680,11 @@
   }
  ],
  "lastRun": {
-  "at": "2026-12-02T14:18:24+00:00",
+  "at": "2026-12-02T17:56:51+00:00",
   "added": [
-   "100-millas-sierras-del-bandolero-2027-0305",
-   "mar-de-boiro-memorial-pepe-buceta-2026-1206",
-   "carrera-salesianos-granada-2027-0131",
-   "entre-cabanes-2026-1213",
-   "pucela-sansil-2026-1226",
-   "san-silvestre-montillana-2026-1227",
-   "san-silvestre-toresana-2026-1231",
-   "carrera-de-las-cuatro-catedrales-medina-de-rioseco-2027-0102",
-   "san-silvestre-arroyana-arroyo-de-la-luz-2026-1230"
+   "carrera-popular-nocturna-san-silvestre-ciudad-de-jodar-2026-1219",
+   "cursa-de-la-dona-de-cornella-2027-0228",
+   "carrera-nocturna-de-las-cuestas-camarena-2027-0313"
   ],
   "updated": {
    "bunt-miko-ajow-2026-1205": [
@@ -25633,19 +25731,6 @@
    ],
    "media-maraton-zaragoza-2027-0314": [
     "route"
-   ],
-   "san-silvestre-solidaria-el-puerto-2026-1227": [
-    "inscripcion"
-   ],
-   "cursa-sant-silvestre-vilanova-del-cami-2026-1231": [
-    "inscripcion"
-   ],
-   "carrera-del-turron-2026-1220": [
-    "km",
-    "banner"
-   ],
-   "carrera-de-la-navidad-5k-vitoria-gasteiz-2026-1223": [
-    "inscripcion"
    ]
   },
   "removed": 0
