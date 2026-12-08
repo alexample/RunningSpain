@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T08:06:40+00:00",
+ "updatedAt": "2026-12-08T14:15:19+00:00",
  "count": 782,
  "races": [
   {
@@ -583,7 +583,7 @@
    "source": "https://sportplan.es/es/events/cursa-de-sant-andreu-sant-andreu-barcelona-es-2026-12-06",
    "checkedAt": "2026-12-06",
    "nosite": false,
-   "revisada": "2026-12-08T08:05+00:00",
+   "revisada": "2026-12-08T14:13+00:00",
    "mediaChecked": "2026-10-27",
    "alt": [
     "https://running.life/en/event/cursa-de-sant-andreu-barcelona"
@@ -907,7 +907,7 @@
     "https://running.life/en/event/10km-de-laviana",
     "https://runedia.mundodeportivo.com/carrera/10k-de-laviana-2026/202619960/"
    ],
-   "revisada": "2026-12-08T08:05+00:00",
+   "revisada": "2026-12-08T14:13+00:00",
    "mediaChecked": "2026-11-22",
    "kmRevisar": "",
    "checkedAt": "2026-12-06",
@@ -943,7 +943,7 @@
    "banner": "https://hj-crono.es/hj-files/evento/79405/cartel.jpg",
    "bannerScore": 9,
    "inscripcionAt": "2026-12-06",
-   "revisada": "2026-12-08T08:05+00:00",
+   "revisada": "2026-12-08T14:14+00:00",
    "mediaChecked": "2026-11-22",
    "km": "10 km",
    "cambio": {
@@ -969,7 +969,7 @@
    "source": "https://sportplan.es/es/events/carrera-popular-productos-de-lobon-lobon-badajoz-es-2026-12-06",
    "checkedAt": "2026-12-06",
    "nosite": true,
-   "revisada": "2026-12-08T08:05+00:00",
+   "revisada": "2026-12-08T14:14+00:00",
    "mediaChecked": "2026-11-26",
    "resultadosAt": "2026-12-08"
   },
@@ -987,7 +987,7 @@
    "source": "https://sportplan.es/es/events/carrera-del-aceite-los-navalmorales-toledo-es-2026-12-06",
    "checkedAt": "2026-12-06",
    "nosite": true,
-   "revisada": "2026-12-08T08:05+00:00",
+   "revisada": "2026-12-08T14:14+00:00",
    "mediaChecked": "2026-11-26",
    "resultadosAt": "2026-12-08"
   },
@@ -1015,7 +1015,7 @@
    "bannerScore": 4,
    "inscripcionAt": "2026-12-06",
    "inscripcion": "cerrada",
-   "revisada": "2026-12-08T08:05+00:00",
+   "revisada": "2026-12-08T14:14+00:00",
    "mediaChecked": "2026-11-22",
    "km": "21,097 km",
    "cambio": {
@@ -1087,7 +1087,7 @@
    "source": "https://sportplan.es/es/events/la-sansi-de-viladecans-viladecans-barcelona-es-2026-12-06",
    "checkedAt": "2026-12-06",
    "nosite": true,
-   "revisada": "2026-12-08T08:05+00:00",
+   "revisada": "2026-12-08T14:14+00:00",
    "mediaChecked": "2026-11-26",
    "resultadosAt": "2026-12-08"
   },
@@ -1114,7 +1114,7 @@
    "bannerScore": 4,
    "inscripcionAt": "2026-12-06",
    "inscripcion": "cerrada",
-   "revisada": "2026-12-08T08:05+00:00",
+   "revisada": "2026-12-08T14:14+00:00",
    "mediaChecked": "2026-11-22",
    "kmRevisar": "",
    "checkedAt": "2026-12-06",
@@ -1150,7 +1150,7 @@
    "official": true,
    "url": "https://www.carreirasgalegas.com/events/xxi-mar-de-boiro-19o-memorial-pepe-buceta/njE2OGlO",
    "addedAt": "2026-12-02",
-   "revisada": "2026-12-08T08:05+00:00",
+   "revisada": "2026-12-08T14:14+00:00",
    "checkedAt": "2026-12-06",
    "nosite": false,
    "km": "10 km",
@@ -1324,7 +1324,7 @@
    "inscripcionAt": "2026-12-08",
    "regResolved": "2026-12-02",
    "regChecked": "2026-12-02",
-   "revisada": "2026-12-08T08:05+00:00",
+   "revisada": "2026-12-08T14:14+00:00",
    "mediaChecked": "2026-12-07",
    "kmRevisar": "",
    "checkedAt": "2026-11-28",
@@ -1369,21 +1369,21 @@
    "alt": [
     "https://running.life/en/event/carrera-de-shostal-de-montuiri"
    ],
-   "revisada": "2026-12-08T08:05+00:00",
+   "revisada": "2026-12-08T14:14+00:00",
    "mediaChecked": "2026-11-07",
    "kmRevisar": "",
    "checkedAt": "2026-10-27",
    "route": "https://www.elitechip.net/es/miperfil",
    "routeFrom": "oficial",
    "cambio": {
-    "t": "2026-11-08T01:48+00:00",
+    "t": "2026-12-08T14:07+00:00",
     "c": [
-     "inscripcion"
-    ],
-    "inscAntes": ""
+     "resultados"
+    ]
    },
    "inscripcion": "abierta",
-   "resultadosAt": "2026-12-08"
+   "resultadosAt": "2026-12-08",
+   "resultados": "https://www.elitechip.net/es/competiciones/xii-carrera-de-s-hostal-de-montuiri-2026/tiempos-paso"
   },
   {
    "name": "Carrera Solidaria Ruta 091 Elche",
@@ -1409,7 +1409,7 @@
    "inscripcionAt": "2026-12-08",
    "regResolved": "2026-12-02",
    "regChecked": "2026-12-02",
-   "revisada": "2026-12-08T08:05+00:00",
+   "revisada": "2026-12-08T14:14+00:00",
    "mediaChecked": "2026-12-07",
    "kmRevisar": "",
    "fechaOk": true,
@@ -1451,7 +1451,7 @@
    "official": true,
    "url": "https://gesport.cat/circuit-maresmenc-cros/",
    "addedAt": "2026-12-06",
-   "revisada": "2026-12-08T07:52+00:00",
+   "revisada": "2026-12-08T14:07+00:00",
    "checkedAt": "2026-12-08",
    "nosite": false,
    "regulation": "https://gesport.cat/wp-content/uploads/2026/09/REGLAMENT-CROS-DE-CANET-2026_Circuit-Maresmenc-Cros.pdf",
@@ -1486,7 +1486,7 @@
    "source": "https://sportplan.es/es/events/cursa-popular-de-porqueres-porqueres-girona-es-2026-12-08",
    "checkedAt": "2026-12-08",
    "nosite": true,
-   "revisada": "2026-12-08T08:05+00:00",
+   "revisada": "2026-12-08T14:14+00:00",
    "mediaChecked": "2026-11-26",
    "resultadosAt": "2026-12-08"
   },
@@ -1506,7 +1506,7 @@
    "official": true,
    "url": "https://www.carreirasgalegas.com/events/iv-media-maraton-concello-de-vilagarcia-de-arousa-cto-xunta-de-galicia-de-media-maraton/a9akwglB",
    "addedAt": "2026-10-31",
-   "revisada": "2026-12-08T08:05+00:00",
+   "revisada": "2026-12-08T14:14+00:00",
    "checkedAt": "2026-12-08",
    "nosite": false,
    "km": "21,097 km",
@@ -1543,7 +1543,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-11-11",
-   "revisada": "2026-12-08T07:52+00:00",
+   "revisada": "2026-12-08T14:07+00:00",
    "checkedAt": "2026-12-08",
    "nosite": true,
    "km": "5 km",
@@ -1572,7 +1572,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/guardiasolidaria2026",
    "addedAt": "2026-11-02",
-   "revisada": "2026-12-08T07:52+00:00",
+   "revisada": "2026-12-08T14:07+00:00",
    "checkedAt": "2026-12-08",
    "nosite": false,
    "signup": true,
@@ -2474,10 +2474,11 @@
    "official_guess": "https://www.endu.net/it/events/maraton-internacional-elche-alicante",
    "addedAt": "2026-10-21",
    "checkedAt": "2026-12-08",
-   "revisada": "2026-12-08T03:07+00:00",
+   "revisada": "2026-12-08T14:07+00:00",
    "mediaChecked": "2026-10-23",
    "alt": [
-    "https://running.life/en/event/maraton-internacional-elche-alicante"
+    "https://running.life/en/event/maraton-internacional-elche-alicante",
+    "https://sportmaniacs.com/es/races/2ordf-maraton-internacional-elche-alicante"
    ],
    "ids": [
     "maraton-internacional-elche-alicante-2026-1129"
@@ -3055,7 +3056,7 @@
    "official": true,
    "url": "https://carrerasciudadreal.es/evento/10k-translogistica-daimiel-2026/",
    "addedAt": "2026-11-01",
-   "revisada": "2026-12-08T07:52+00:00",
+   "revisada": "2026-12-08T14:07+00:00",
    "checkedAt": "2026-11-25",
    "nosite": false,
    "regResolved": "2026-12-03",
@@ -3066,7 +3067,7 @@
    "km": "10 km",
    "inscripcionAt": "2026-12-08",
    "cambio": {
-    "t": "2026-12-08T07:52+00:00",
+    "t": "2026-12-08T14:07+00:00",
     "c": [
      "route"
     ]
@@ -4815,7 +4816,7 @@
    "inscripcionAt": "2026-12-08",
    "regResolved": "2026-12-02",
    "regChecked": "2026-12-02",
-   "revisada": "2026-12-08T07:52+00:00",
+   "revisada": "2026-12-08T14:07+00:00",
    "route": "https://es.wikiloc.com/wikiloc/view.do?id=291061369",
    "alt": [
     "https://running.life/en/event/carrera-popular-de-navidad-de-soto-del-real"
@@ -4823,7 +4824,7 @@
    "checkedAt": "2026-12-08",
    "km": "11 km · 10 km",
    "cambio": {
-    "t": "2026-12-08T07:52+00:00",
+    "t": "2026-12-08T14:07+00:00",
     "c": [
      "banner"
     ]
@@ -6840,7 +6841,7 @@
     ],
     "inscAntes": ""
    },
-   "iaAt": "2026-12-01",
+   "iaAt": "2026-12-08",
    "inscripcion": "abierta",
    "ia": [
     "inscripcion"
@@ -6933,18 +6934,20 @@
    "mediaChecked": "2026-12-03",
    "inscripcionAt": "2026-12-08",
    "cambio": {
-    "t": "2026-12-01T14:07+00:00",
+    "t": "2026-12-08T14:07+00:00",
     "c": [
-     "inscripcion"
-    ],
-    "inscAntes": ""
+     "banner"
+    ]
    },
-   "iaAt": "2026-12-01",
+   "iaAt": "2026-12-08",
    "inscripcion": "abierta",
    "ia": [
+    "banner",
     "inscripcion"
    ],
-   "changedAt": "2026-12-01"
+   "changedAt": "2026-12-08",
+   "banner": "https://wsrv.nl/?url=https%3A%2F%2Fccnorte.com%2Fuploads%2Fimages%2Fcartel-6afed0a5dc6404.05605319.jpg&w=800&we&output=webp&maxage=7d",
+   "bannerScore": 3
   },
   {
    "name": "Maratón Clandestino",
@@ -6975,7 +6978,7 @@
      "banner"
     ]
    },
-   "iaAt": "2026-12-01"
+   "iaAt": "2026-12-08"
   },
   {
    "name": "Media Maratón Ciudad de Tacoronte",
@@ -7017,7 +7020,7 @@
     ],
     "inscAntes": ""
    },
-   "iaAt": "2026-12-01",
+   "iaAt": "2026-12-08",
    "inscripcion": "abierta",
    "ia": [
     "inscripcion"
@@ -8487,7 +8490,8 @@
     "c": [
      "nueva"
     ]
-   }
+   },
+   "iaAt": "2026-12-08"
   },
   {
    "name": "Carrera San Silvestre Requena",
@@ -9536,7 +9540,8 @@
    },
    "alt": [
     "https://running.life/en/event/run-foz-run-nadal"
-   ]
+   ],
+   "iaAt": "2026-12-08"
   },
   {
    "name": "XII Carrera Solidaria Urda.",
@@ -9572,7 +9577,8 @@
     "c": [
      "nueva"
     ]
-   }
+   },
+   "iaAt": "2026-12-08"
   },
   {
    "name": "La San Silvestre más Bestia",
@@ -9615,7 +9621,8 @@
      "inscripcion"
     ],
     "inscAntes": ""
-   }
+   },
+   "iaAt": "2026-12-08"
   },
   {
    "name": "San Silvestre de El Ejido",
@@ -9643,19 +9650,20 @@
    "banner": "https://www.cruzandolameta.es/media-clm/carteles/xxxix-san-silvestre-el-ejido-2026-611824fac8.webp",
    "bannerScore": 9,
    "cambio": {
-    "t": "2026-11-27T03:07+00:00",
+    "t": "2026-12-08T14:07+00:00",
     "c": [
-     "url",
-     "banner",
-     "time",
-     "km",
      "inscripcion"
     ],
     "inscAntes": ""
    },
    "km": "10 km · 5 km",
-   "changedAt": "2026-11-27",
-   "inscripcionAt": "2026-12-08"
+   "changedAt": "2026-12-08",
+   "inscripcionAt": "2026-12-08",
+   "iaAt": "2026-12-08",
+   "inscripcion": "abierta",
+   "ia": [
+    "inscripcion"
+   ]
   },
   {
    "name": "San Silvestre - Mula",
@@ -9690,7 +9698,8 @@
     "c": [
      "nueva"
     ]
-   }
+   },
+   "iaAt": "2026-12-08"
   },
   {
    "name": "San Silvestre Archena",
@@ -9790,7 +9799,8 @@
    },
    "alt": [
     "https://www.carreraspopulares.com/carrera/san-silvestre-sevillana"
-   ]
+   ],
+   "iaAt": "2026-12-08"
   },
   {
    "name": "Sanselvestre de San Sebastián de los Reyes",
@@ -9884,7 +9894,8 @@
    },
    "alt": [
     "https://www.carreraspopulares.com/carrera/carrera-lobos-chiprana"
-   ]
+   ],
+   "iaAt": "2026-12-08"
   },
   {
    "name": "3ª San Silvestre Andarina -medal",
@@ -9967,7 +9978,7 @@
    "official": true,
    "url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8985",
    "addedAt": "2026-11-03",
-   "revisada": "2026-12-08T07:52+00:00",
+   "revisada": "2026-12-08T14:07+00:00",
    "checkedAt": "2026-12-08",
    "nosite": false,
    "signup": true,
@@ -9977,7 +9988,7 @@
    "km": "5 km",
    "inscripcionAt": "2026-12-08",
    "cambio": {
-    "t": "2026-12-08T07:52+00:00",
+    "t": "2026-12-08T14:07+00:00",
     "c": [
      "banner"
     ]
@@ -10048,14 +10059,14 @@
    "official": true,
    "url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8976",
    "addedAt": "2026-10-27",
-   "revisada": "2026-12-08T07:52+00:00",
+   "revisada": "2026-12-08T14:07+00:00",
    "checkedAt": "2026-12-08",
    "nosite": false,
    "signup": true,
    "km": "10 km · 5 km · 4 km",
    "inscripcionAt": "2026-12-08",
    "cambio": {
-    "t": "2026-12-08T07:52+00:00",
+    "t": "2026-12-08T14:07+00:00",
     "c": [
      "banner"
     ]
@@ -12646,12 +12657,12 @@
    "bannerScore": 4,
    "inscripcionAt": "2026-12-08",
    "regChecked": "2026-12-02",
-   "revisada": "2026-12-08T07:52+00:00",
+   "revisada": "2026-12-08T14:07+00:00",
    "mediaChecked": "2026-10-24",
    "route": "https://sansilvestretoledana.es/wp-content/uploads/2025/08/Plano-recorrido-1030x957.jpg",
    "kmRevisar": "",
    "cambio": {
-    "t": "2026-12-08T07:52+00:00",
+    "t": "2026-12-08T14:07+00:00",
     "c": [
      "time"
     ]
@@ -12814,7 +12825,7 @@
    "alt": [
     "https://running.life/en/event/san-silvestre-manzanares-el-real"
    ],
-   "revisada": "2026-12-08T07:52+00:00",
+   "revisada": "2026-12-08T14:07+00:00",
    "signup": true,
    "regulation": "https://youevent.es/sport/.%5Cmultimedia%5Creglamentos%5CReglamentoXIISanSilvestreManzanareselReal.pdf",
    "regResolved": "2026-12-08",
@@ -12826,7 +12837,7 @@
    "changedAt": "2026-12-04",
    "inscripcionAt": "2026-12-08",
    "cambio": {
-    "t": "2026-12-08T07:52+00:00",
+    "t": "2026-12-08T14:07+00:00",
     "c": [
      "banner"
     ]
@@ -13099,13 +13110,13 @@
    "source": "https://sportplan.es/es/events/san-silvestre-alpedretena-alpedrete-madrid-es-2026-12-31",
    "checkedAt": "2026-12-04",
    "nosite": false,
-   "revisada": "2026-12-08T07:52+00:00",
+   "revisada": "2026-12-08T14:07+00:00",
    "alt": [
     "https://running.life/en/event/san-silvestre-solidaria-alpedretena"
    ],
    "official_guess": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8928",
    "cambio": {
-    "t": "2026-12-08T07:52+00:00",
+    "t": "2026-12-08T14:07+00:00",
     "c": [
      "banner"
     ]
@@ -19766,7 +19777,7 @@
    "official": true,
    "url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9040",
    "addedAt": "2026-11-18",
-   "revisada": "2026-12-08T07:52+00:00",
+   "revisada": "2026-12-08T14:07+00:00",
    "checkedAt": "2026-12-02",
    "nosite": false,
    "signup": true,
@@ -19776,7 +19787,7 @@
    "km": "7 km · 5 km",
    "inscripcionAt": "2026-12-04",
    "cambio": {
-    "t": "2026-12-08T07:52+00:00",
+    "t": "2026-12-08T14:07+00:00",
     "c": [
      "banner"
     ]
@@ -20313,23 +20324,15 @@
    "price": "10 €",
    "source": "https://running.life/en/event/carrera-y-marcha-solidaria-de-la-paz-alcobendas",
    "official_guess": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8908",
-   "banner": "https://youevent.es/sport/banners/Cartel_20261205_TrailDeNavidadEspinosa-2026_w180.png",
-   "bannerScore": 9,
    "id": "carrera-y-marcha-solidaria-de-la-paz-alcobendas-2027-0131",
    "official": true,
    "url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8908",
    "addedAt": "2026-12-08",
-   "revisada": "2026-12-08T07:52+00:00",
-   "mediaChecked": "2026-12-08",
+   "revisada": "2026-12-08T14:07+00:00",
    "cambio": {
-    "t": "2026-12-08T07:52+00:00",
+    "t": "2026-12-08T14:07+00:00",
     "c": [
-     "url",
-     "regulation",
-     "banner",
-     "price",
-     "time",
-     "km"
+     "banner"
     ]
    },
    "checkedAt": "2026-12-08",
@@ -20340,7 +20343,10 @@
    "regChecked": "2026-12-08",
    "km": "5 km",
    "changedAt": "2026-12-08",
-   "inscripcionAt": "2026-12-08"
+   "inscripcionAt": "2026-12-08",
+   "mediaChecked": "2026-12-08",
+   "banner": "https://youevent.es/sport/banners/Cartel_20261205_TrailDeNavidadEspinosa-2026_w180.png",
+   "bannerScore": 9
   },
   {
    "name": "II Cursa Ud Ibiza",
@@ -21118,12 +21124,12 @@
    "km": "10 km · 5 km",
    "changedAt": "2026-12-08",
    "inscripcionAt": "2026-12-02",
-   "revisada": "2026-12-08T07:52+00:00",
+   "revisada": "2026-12-08T14:07+00:00",
    "route": "https://es.wikiloc.com/wikiloc/view.do?id=241038100",
    "kmRevisar": "",
    "checkedAt": "2026-12-08",
    "cambio": {
-    "t": "2026-12-08T07:52+00:00",
+    "t": "2026-12-08T14:07+00:00",
     "c": [
      "banner"
     ]
@@ -21132,9 +21138,9 @@
    "regulation": "https://youevent.es/sport/.%5Cmultimedia%5Creglamentos%5CReglamento16CarreraPedestreVegadeCantimpalos.pdf",
    "regResolved": "2026-12-02",
    "regChecked": "2026-12-02",
+   "mediaChecked": "2026-12-08",
    "banner": "https://youevent.es/sport/banners/Cartel_20261205_TrailDeNavidadEspinosa-2026_w180.png",
-   "bannerScore": 9,
-   "mediaChecked": "2026-12-08"
+   "bannerScore": 9
   },
   {
    "name": "Frío Extremo Monreal Del Campo",
@@ -21387,16 +21393,17 @@
    "bannerScore": 4,
    "inscripcionAt": "2026-12-02",
    "regChecked": "2026-12-02",
-   "revisada": "2026-12-08T07:52+00:00",
+   "revisada": "2026-12-08T14:07+00:00",
    "kmRevisar": "",
    "checkedAt": "2026-12-08",
    "cambio": {
-    "t": "2026-12-08T07:52+00:00",
+    "t": "2026-12-08T14:07+00:00",
     "c": [
      "route"
     ]
    },
    "routeFrom": "oficial",
+   "mediaChecked": "2026-12-08",
    "route": "https://10kibiza.com/"
   },
   {
@@ -23746,7 +23753,7 @@
    "official": true,
    "url": "https://trcabrafeixet.com/bufavents.html",
    "addedAt": "2026-11-10",
-   "revisada": "2026-12-08T07:52+00:00",
+   "revisada": "2026-12-08T14:07+00:00",
    "checkedAt": "2026-12-08",
    "nosite": false,
    "regulation": "https://trcabrafeixet.com/assets/Resultats%20Bufavents/I%20edici%C3%B3%20Classificacions/classificacio-bufavents-2025-absoluta.pdf",
@@ -23756,12 +23763,13 @@
    "km": "21,097 km · 16 km · 12 km",
    "inscripcionAt": "2026-12-04",
    "cambio": {
-    "t": "2026-12-08T07:52+00:00",
+    "t": "2026-12-08T14:07+00:00",
     "c": [
      "route"
     ]
    },
    "changedAt": "2026-12-08",
+   "mediaChecked": "2026-12-08",
    "route": "https://trcabrafeixet.com/assets/img/la%20bufavents/galeria-marxa-grup.jpg"
   },
   {
@@ -23928,9 +23936,9 @@
    "official": true,
    "url": "https://www.mitjaterrassa.org/",
    "addedAt": "2026-11-10",
-   "revisada": "2026-12-08T07:52+00:00",
+   "revisada": "2026-12-08T14:07+00:00",
    "cambio": {
-    "t": "2026-12-08T07:52+00:00",
+    "t": "2026-12-08T14:07+00:00",
     "c": [
      "route"
     ]
@@ -23941,6 +23949,7 @@
    "changedAt": "2026-12-08",
    "inscripcionAt": "2026-12-04",
    "routeFrom": "oficial",
+   "mediaChecked": "2026-12-08",
    "route": "https://www.mitjaterrassa.org/wp-content/uploads/2026/11/mmt-opt-mmt-bn-m00048.webp"
   },
   {
@@ -25283,10 +25292,11 @@
    "official": true,
    "url": "https://mediamaratonzaragoza.com/",
    "addedAt": "2026-11-24",
-   "revisada": "2026-12-08T07:52+00:00",
+   "revisada": "2026-12-08T14:07+00:00",
    "cambio": {
-    "t": "2026-12-08T07:52+00:00",
+    "t": "2026-12-08T14:07+00:00",
     "c": [
+     "banner",
      "route"
     ]
    },
@@ -25295,8 +25305,8 @@
    "regulation": "https://mediamaratonzaragoza.com/eventos/xxix-rodi-media-maraton-ibercaja-ciudad-de-zaragoza/reglamento",
    "regResolved": "2026-12-02",
    "regChecked": "2026-12-02",
-   "banner": "https://mediamaratonzaragoza.com/storage/hero-slides/HZ8XrU06BuetNK6XujJvfy3ZSHbagqqk4kBqZVty.jpg",
-   "bannerScore": 2,
+   "banner": "https://mediamaratonzaragoza.com/storage/news/ya-somos-mas-de-5000-inscritos/hero/5000-inscritos.webp",
+   "bannerScore": 3,
    "routeFrom": "oficial",
    "km": "21,097 km · 5 km",
    "changedAt": "2026-11-24",
@@ -26301,48 +26311,11 @@
   }
  ],
  "lastRun": {
-  "at": "2026-12-08T08:06:40+00:00",
-  "added": [
-   "carrera-solidaria-dulces-lessons-2027-0207"
-  ],
+  "at": "2026-12-08T14:15:19+00:00",
+  "added": [],
   "updated": {
    "san-silvestre-toledana-2026": [
     "time"
-   ],
-   "carrera-y-marcha-solidaria-de-la-paz-alcobendas-2027-0131": [
-    "url",
-    "regulation",
-    "banner",
-    "price",
-    "time",
-    "km"
-   ],
-   "carrera-pedestre-vega-de-cantimpalos-2027-0206": [
-    "banner"
-   ],
-   "mitja-marato-colomenca-2027-0207": [
-    "url",
-    "banner",
-    "km"
-   ],
-   "10k-ibiza-platja-d-en-bossa-2027-0207": [
-    "route"
-   ],
-   "carrera-de-la-primavera-2027-0214": [
-    "banner"
-   ],
-   "la-bufavents-2027-0228": [
-    "route"
-   ],
-   "mitja-marato-de-terrassa-2027-0228": [
-    "route"
-   ],
-   "media-maraton-ciudad-de-salamanca-2027-0307": [
-    "regulation",
-    "route"
-   ],
-   "mitja-marato-de-rams-de-vic-2027-0314": [
-    "banner"
    ],
    "10k-translogistica-de-daimiel-2026-1213": [
     "route"
@@ -26365,11 +26338,33 @@
    "vuelta-a-los-jardines-de-la-granja-2027-0124": [
     "banner"
    ],
-   "media-maraton-zaragoza-2027-0314": [
+   "carrera-y-marcha-solidaria-de-la-paz-alcobendas-2027-0131": [
+    "banner"
+   ],
+   "carrera-pedestre-vega-de-cantimpalos-2027-0206": [
+    "banner"
+   ],
+   "10k-ibiza-platja-d-en-bossa-2027-0207": [
     "route"
    ],
-   "carreira-do-nadal-de-san-cibrao-das-vinas-2026-1220": [
+   "la-bufavents-2027-0228": [
+    "route"
+   ],
+   "mitja-marato-de-terrassa-2027-0228": [
+    "route"
+   ],
+   "media-maraton-zaragoza-2027-0314": [
+    "banner",
+    "route"
+   ],
+   "carrera-de-s-hostal-de-montuiri-2026-1208": [
+    "resultados"
+   ],
+   "lugo-monumental-2026-1220": [
     "banner"
+   ],
+   "san-silvestre-de-el-ejido-2026-1227": [
+    "inscripcion"
    ]
   },
   "removed": 0
