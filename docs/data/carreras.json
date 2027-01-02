@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T03:09:33+00:00",
+ "updatedAt": "2027-01-02T03:24:16+00:00",
  "count": 741,
  "races": [
   {
@@ -5996,7 +5996,7 @@
    "official": true,
    "url": "https://www.babelsport.com/evento/xxviii-carrera-san-silvestre-de-bullas-2026/Reglamento/",
    "addedAt": "2026-12-01",
-   "revisada": "2027-01-02T03:04+00:00",
+   "revisada": "2027-01-02T03:20+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "regulation": "https://www.babelsport.com/userfiles/seccion-511-02acfa68b43f6933e9f3eaa8.pdf",
@@ -6077,7 +6077,7 @@
    "official": true,
    "url": "https://curses.cat/santsilvestrecadaques2026/",
    "addedAt": "2026-11-09",
-   "revisada": "2027-01-02T03:04+00:00",
+   "revisada": "2027-01-02T03:20+00:00",
    "checkedAt": "2026-11-09",
    "nosite": false,
    "regulation": "https://curses.cat/santsilvestrecadaques2026/reglament.pdf",
@@ -6118,7 +6118,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-cosladena-coslada-madrid-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:04+00:00",
+   "revisada": "2027-01-02T03:20+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://www.carreraspopulares.com/carrera/san-silvestre-coslada"
@@ -6161,7 +6161,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-12-01",
-   "revisada": "2027-01-02T03:04+00:00",
+   "revisada": "2027-01-02T03:20+00:00",
    "checkedAt": "2026-12-31",
    "nosite": true,
    "mediaChecked": "2026-12-31",
@@ -6239,7 +6239,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-lagunera-la-laguna-tenerife-es-2026-12-31",
    "checkedAt": "2026-12-12",
    "nosite": false,
-   "revisada": "2027-01-02T03:04+00:00",
+   "revisada": "2027-01-02T03:20+00:00",
    "mediaChecked": "2026-12-11",
    "alt": [
     "https://running.life/en/event/san-silvestre-lagunera"
@@ -6292,7 +6292,7 @@
    "alt": [
     "https://running.life/en/event/san-silvestre-manzanares-el-real"
    ],
-   "revisada": "2027-01-02T03:04+00:00",
+   "revisada": "2027-01-02T03:20+00:00",
    "signup": true,
    "regulation": "https://youevent.es/sport/.%5Cmultimedia%5Creglamentos%5CReglamentoXIISanSilvestreManzanareselReal.pdf",
    "regResolved": "2026-12-24",
@@ -6304,7 +6304,7 @@
    "changedAt": "2026-12-04",
    "inscripcionAt": "2026-12-31",
    "cambio": {
-    "t": "2027-01-02T02:55+00:00",
+    "t": "2027-01-02T03:09+00:00",
     "c": [
      "resultados"
     ]
@@ -6379,7 +6379,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-de-langreo-en-familia-langreo-asturias-es-2026-12-31",
    "checkedAt": "2026-11-14",
    "nosite": false,
-   "revisada": "2027-01-02T03:04+00:00",
+   "revisada": "2027-01-02T03:20+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://running.life/en/event/san-silvestre-en-familia-langreo"
@@ -6470,7 +6470,7 @@
    "nosite": true,
    "banner": "https://www.correrjuntos.com/public/pexels/10168167-1200.webp",
    "bannerScore": 4,
-   "revisada": "2027-01-02T03:04+00:00",
+   "revisada": "2027-01-02T03:20+00:00",
    "mediaChecked": "2026-12-23",
    "price": "3 €",
    "km": "10 km · 6,2 km",
@@ -6503,7 +6503,7 @@
    "url": "",
    "addedAt": "2026-10-21",
    "checkedAt": "2026-12-31",
-   "revisada": "2027-01-02T03:04+00:00",
+   "revisada": "2027-01-02T03:20+00:00",
    "alt": [
     "https://runedia.mundodeportivo.com/carrera/cursa-sant-silvestre-canovelles-2026-2026/202637545/"
    ],
@@ -6511,7 +6511,7 @@
    "km": "10 km",
    "changedAt": "2026-12-28",
    "cambio": {
-    "t": "2027-01-02T02:55+00:00",
+    "t": "2027-01-02T03:09+00:00",
     "c": [
      "resultados"
     ]
@@ -6623,13 +6623,13 @@
    "source": "https://sportplan.es/es/events/san-silvestre-alpedretena-alpedrete-madrid-es-2026-12-31",
    "checkedAt": "2026-12-04",
    "nosite": false,
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:20+00:00",
    "alt": [
     "https://running.life/en/event/san-silvestre-solidaria-alpedretena"
    ],
    "official_guess": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8928",
    "cambio": {
-    "t": "2027-01-02T02:55+00:00",
+    "t": "2027-01-02T03:09+00:00",
     "c": [
      "resultados"
     ]
@@ -6713,7 +6713,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-12-27",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:20+00:00",
    "checkedAt": "2026-12-31",
    "nosite": true,
    "mediaChecked": "2026-12-27",
@@ -6745,7 +6745,7 @@
    "official": true,
    "url": "https://cronelec.es/calendario/xxxvii-san-silvestre-s-m-r-a-2026/",
    "addedAt": "2026-12-11",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:20+00:00",
    "mediaChecked": "2026-12-26",
    "cambio": {
     "t": "2026-12-26T02:38+00:00",
@@ -6786,7 +6786,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-valle-de-egues-valle-de-egues-eguesibar-navarra-es-2026-12-31",
    "checkedAt": "2026-12-12",
    "nosite": false,
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:20+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://running.life/en/event/san-silvestre-valle-de-egues"
@@ -6834,7 +6834,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-vicalvarena-vicalvaro-madrid-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:20+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://www.carreraspopulares.com/carrera/san-silvestre-vicalvaro"
@@ -6915,7 +6915,7 @@
    "official": true,
    "url": "https://www.conxip.com/eventos/detalle/3361",
    "addedAt": "2026-10-28",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:20+00:00",
    "checkedAt": "2026-10-28",
    "nosite": false,
    "regulation": "https://www.conxip.com/reglamentos/reglamento_3361_20261026115655_9586a5.pdf",
@@ -7084,7 +7084,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-12-20",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "checkedAt": "2026-12-31",
    "nosite": true,
    "mediaChecked": "2026-12-20",
@@ -7173,7 +7173,7 @@
    "alt": [
     "https://running.life/en/event/san-silvestre-colmenar-viejo"
    ],
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "route": "https://www.sansilvestrecolmenarviejo.com/ssc-recorrido",
    "kmRevisar": "",
    "checkedAt": "2026-10-27",
@@ -7181,7 +7181,7 @@
    "mediaChecked": "2026-12-11",
    "inscripcion": "abierta",
    "cambio": {
-    "t": "2027-01-02T02:55+00:00",
+    "t": "2027-01-02T03:09+00:00",
     "c": [
      "resultados"
     ]
@@ -7210,7 +7210,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-ilicitana-elche-alicante-es-2026-12-31",
    "checkedAt": "2026-12-19",
    "nosite": false,
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://running.life/en/event/san-silvestre-ilicitana"
@@ -7258,7 +7258,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-lasarte-oria-lasarte-oria-gipuzkoa-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": false,
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-11-11",
    "alt": [
     "https://running.life/en/event/san-silvestre-lasarte-oria"
@@ -7299,7 +7299,7 @@
    "official": true,
    "url": "https://www.chiplevante.com/es/prueba/san-silvestre-santa-pola-792-2026",
    "addedAt": "2026-12-30",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "regulation": "https://www.chiplevante.com/files/documentacion/REGLAMENTOSSSANTAPOLA26.pdf",
@@ -7309,7 +7309,7 @@
    "mediaChecked": "2026-12-30",
    "inscripcionAt": "2026-12-31",
    "cambio": {
-    "t": "2027-01-02T02:55+00:00",
+    "t": "2027-01-02T03:09+00:00",
     "c": [
      "resultados"
     ]
@@ -7468,11 +7468,11 @@
    "bannerScore": 4,
    "changedAt": "2026-11-27",
    "inscripcionAt": "2026-12-31",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-10-24",
    "km": "5 km",
    "cambio": {
-    "t": "2027-01-02T02:55+00:00",
+    "t": "2027-01-02T03:09+00:00",
     "c": [
      "resultados"
     ]
@@ -7508,7 +7508,7 @@
    "official": true,
    "url": "https://cronosports.com/evento/sant-silvestre-ganxona-2026",
    "addedAt": "2026-12-27",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "checkedAt": "2026-12-27",
    "nosite": false,
    "regulation": "https://cronosports.com/evento/sant-silvestre-ganxona-2026/reglamento",
@@ -7640,7 +7640,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-arandina-aranda-de-duero-burgos-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": false,
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://running.life/en/event/san-silvestre-arandina"
@@ -7682,7 +7682,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-gallarda-marchamalo-guadalajara-es-2026-12-31",
    "checkedAt": "2026-12-18",
    "nosite": false,
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://running.life/en/event/san-silvestre-gallarda"
@@ -7728,7 +7728,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/vi-san-silvestre-marchamalo-2026",
    "addedAt": "2026-11-08",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "checkedAt": "2026-11-08",
    "nosite": false,
    "signup": true,
@@ -7770,7 +7770,7 @@
    "alt": [
     "https://running.life/en/event/san-silvestre-albacete"
    ],
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-10-27",
    "banner": "https://albaceterunning.com/wp-content/uploads/2026/10/cartel-ss26-rrss-824x1030.webp",
    "bannerScore": 10,
@@ -7813,7 +7813,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-de-barbastro-barbastro-huesca-es-2026-12-31",
    "checkedAt": "2026-12-20",
    "nosite": false,
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-11",
    "alt": [
     "https://running.life/en/event/san-silvestre-de-barbastro"
@@ -7918,13 +7918,13 @@
     "https://running.life/en/event/cursa-dels-nassos-macanet-de-cabrenys"
    ],
    "kmRevisar": "",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "checkedAt": "2026-10-27",
    "bannerScore": 3,
    "route": "https://cursadenassos.barcelona/es/la-carrera/recorrido",
    "routeFrom": "oficial",
    "cambio": {
-    "t": "2027-01-02T02:55+00:00",
+    "t": "2027-01-02T03:09+00:00",
     "c": [
      "resultados"
     ]
@@ -8002,7 +8002,7 @@
    "km": "5 km",
    "changedAt": "2026-12-20",
    "inscripcionAt": "2026-12-31",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "kmRevisar": "",
    "checkedAt": "2026-11-10",
    "mediaChecked": "2026-12-26",
@@ -8043,7 +8043,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-12-04",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "checkedAt": "2026-12-31",
    "nosite": true,
    "km": "6 km",
@@ -8110,7 +8110,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-12-12",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "checkedAt": "2026-12-31",
    "nosite": true,
    "mediaChecked": "2026-12-27",
@@ -8141,7 +8141,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-de-eldense-elda-alicante-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": false,
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://running.life/en/event/san-silvestre-eldense",
@@ -8156,7 +8156,7 @@
    "changedAt": "2026-12-21",
    "inscripcionAt": "2026-12-31",
    "cambio": {
-    "t": "2027-01-02T02:55+00:00",
+    "t": "2027-01-02T03:09+00:00",
     "c": [
      "resultados"
     ]
@@ -8271,7 +8271,7 @@
    "official": true,
    "url": "https://inscripciones.cronorunner.com/evento/14-sant-silvestre-solidaria-alginet",
    "addedAt": "2026-11-29",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "km": "5 km",
@@ -8352,10 +8352,10 @@
    "official": false,
    "url": "",
    "addedAt": "2026-12-17",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-17",
    "cambio": {
-    "t": "2027-01-02T02:55+00:00",
+    "t": "2027-01-02T03:09+00:00",
     "c": [
      "resultados"
     ]
@@ -8546,7 +8546,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/andoaingo-x-san-silbestrea",
    "addedAt": "2026-12-06",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "signup": true,
@@ -8580,7 +8580,7 @@
    "official": true,
    "url": "https://www.herrikrosa.eus/VerInscritos2Parejas.asp?carrera=488",
    "addedAt": "2026-11-26",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "banner": "https://www.herrikrosa.eus/carteles/cartel_ss_urretxu.jpg",
@@ -8589,7 +8589,7 @@
    "mediaChecked": "2026-12-26",
    "inscripcionAt": "2026-12-31",
    "cambio": {
-    "t": "2027-01-02T02:55+00:00",
+    "t": "2027-01-02T03:09+00:00",
     "c": [
      "resultados"
     ]
@@ -8620,7 +8620,7 @@
    "official": true,
    "url": "https://www.herrikrosa.eus/VerInscritos2.asp?carrera=240&Submit=Bidali",
    "addedAt": "2026-12-15",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "banner": "https://www.herrikrosa.eus/carteles/cartel_burlata_ss.jpg",
@@ -8703,7 +8703,7 @@
    "source": "https://sportplan.es/es/events/cursa-sant-silvestre-ciutat-d-inca-inca-islas-baleares-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -8802,7 +8802,7 @@
    "source": "https://sportplan.es/es/events/cursa-sant-silvestre-de-tarragona-tarragona-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -8864,7 +8864,7 @@
    "official": true,
    "url": "https://inscripcion.kirolprobak.com/inscripcion/xviii-durangoko-san-silvestre-lasterketa/",
    "addedAt": "2026-12-01",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "km": "5 km",
@@ -8904,7 +8904,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/era-san-silvestre-vielha",
    "addedAt": "2026-11-02",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "signup": true,
@@ -9025,7 +9025,7 @@
    "km": "5 km",
    "changedAt": "2026-12-17",
    "inscripcionAt": "2026-12-31",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "kmRevisar": "",
    "checkedAt": "2026-12-31",
    "mediaChecked": "2026-12-26",
@@ -9063,7 +9063,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/legazpisan-silbestrea-2026",
    "addedAt": "2026-11-28",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "signup": true,
@@ -9151,7 +9151,7 @@
    "changedAt": "2026-10-23",
    "inscripcionAt": "2026-12-31",
    "inscripcion": "cerrada",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-23",
    "kmRevisar": "",
    "checkedAt": "2026-12-31",
@@ -9183,7 +9183,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/palestinaren-aldeko-san-silbestrea-2026",
    "addedAt": "2026-11-28",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "signup": true,
@@ -9222,7 +9222,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/li-san-silbestre-beasain",
    "addedAt": "2026-11-03",
-   "revisada": "2027-01-02T03:05+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-18",
    "cambio": {
     "t": "2026-12-30T03:25+00:00",
@@ -9264,7 +9264,7 @@
    "official": true,
    "url": "https://inscripcion.kirolprobak.com/inscripcion/san-silbestre-lasterketa-herrikoia-elgoibar-2026/",
    "addedAt": "2026-12-14",
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "regulation": "https://inscripcion.kirolprobak.com/inscripcion/san-silbestre-lasterketa-herrikoia-elgoibar-2026/reglamento/",
@@ -9304,7 +9304,7 @@
    "official": true,
    "url": "http://www.pradejon.es/san-silvestre",
    "addedAt": "2026-12-24",
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-24",
    "cambio": {
     "t": "2026-12-27T03:23+00:00",
@@ -9346,7 +9346,7 @@
    "official": true,
    "url": "https://www.avaibooksports.com/inscripcion/xxi-san-silvestre-zaragoza-el-rincon-2026/",
    "addedAt": "2026-12-06",
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "regulation": "https://www.avaibooksports.com/inscripcion/xxi-san-silvestre-zaragoza-el-rincon-2026/reglamento/",
@@ -9384,7 +9384,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-a-coruna-a-coruna-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -9407,7 +9407,7 @@
    "official": true,
    "url": "https://inscripciones.runvasport.es/inscripcion/xiii-san-silvestre-alaejana-2026/",
    "addedAt": "2026-12-28",
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "regulation": "https://inscripciones.runvasport.es/inscripcion/xiii-san-silvestre-alaejana-2026/reglamento/",
@@ -9445,7 +9445,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-alcarrena-azuqueca-de-henares-guadalajara-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -9463,7 +9463,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-alcoyana-alcoi-alicante-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -9485,7 +9485,7 @@
    "official": true,
    "url": "https://inscripciones.runvasport.es/inscripcion/xx-san-silvestre-arevalense-memorial-noemi-saez-diaz/",
    "addedAt": "2026-12-10",
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "regulation": "https://inscripciones.runvasport.es/inscripcion/xx-san-silvestre-arevalense-memorial-noemi-saez-diaz/reglamento/",
@@ -9523,7 +9523,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-barakaldesa-barakaldo-bizkaia-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -9541,7 +9541,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-banezana-la-baneza-leon-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -9561,7 +9561,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-10-30",
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "checkedAt": "2026-12-31",
    "km": "5 km",
    "mediaChecked": "2026-12-29",
@@ -9588,7 +9588,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-burlada-burlada-navarra-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -9610,7 +9610,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/san-silvestre-cebollana-2026",
    "addedAt": "2026-12-13",
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-13",
    "cambio": {
     "t": "2026-12-31T03:33+00:00",
@@ -9647,7 +9647,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-cidiana-burgos-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -9708,7 +9708,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-cordobesa-cordoba-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": false,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://running.life/en/event/san-silvestre-cordobesa"
@@ -9750,7 +9750,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-corraliega-corrales-d-buelna-cantabria-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:21+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -9770,7 +9770,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-donostiarra-donostia-san-sebastian-gipuzkoa-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": false,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://running.life/en/event/san-silvestre-donostiarra"
@@ -9809,7 +9809,7 @@
    "official": true,
    "url": "https://www.cronofinisher.com/evento/iii-san-silvestre-fuente-de-cantos/",
    "addedAt": "2026-12-15",
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "regulation": "https://www.cronofinisher.com/images/biblioteca_eventos/777/reglamento-2026.pdf",
@@ -9858,7 +9858,7 @@
    "regResolved": "2026-12-26",
    "inscripcionAt": "2026-12-31",
    "regChecked": "2026-12-26",
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "mediaChecked": "2026-12-23",
    "kmRevisar": "",
    "checkedAt": "2026-12-31",
@@ -9892,7 +9892,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-golden-mile-las-americas-arona-tenerife-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": false,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://running.life/en/event/san-silvestre-golden-mile-playa-de-las-americas"
@@ -9935,7 +9935,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-sport-mundi-hondarribia-gipuzkoa-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -10000,7 +10000,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-jerezana-jerez-de-la-frontera-cadiz-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -10022,7 +10022,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/san-silvestre-labastida-2026",
    "addedAt": "2026-12-13",
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "mediaChecked": "2026-12-28",
    "cambio": {
     "t": "2026-12-31T03:33+00:00",
@@ -10058,7 +10058,7 @@
    "official": true,
    "url": "https://dorsal1.com/producto/ii-san-silvestre-landetera/",
    "addedAt": "2026-10-25",
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "nosite": false,
    "inscripcionAt": "2026-12-31",
    "checkedAt": "2026-12-31",
@@ -10104,7 +10104,7 @@
    "checkedAt": "2026-12-31",
    "banner": "https://www.sansilvestre.es/wp-content/uploads/2026/02/sansil26.jpg",
    "bannerScore": 4,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "mediaChecked": "2026-12-23",
    "km": "6 km · 5 km",
    "changedAt": "2026-10-30",
@@ -10133,7 +10133,7 @@
    "official": true,
    "url": "https://cronocheck.com/san-silvestre-milagros-2026",
    "addedAt": "2026-12-03",
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "banner": "https://cronocheck.com/uploads/event/2164/media/1200_3.jpg",
@@ -10171,7 +10171,7 @@
    "alt": [
     "https://running.life/en/event/san-silvestre-montijana"
    ],
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "mediaChecked": "2026-12-26",
    "banner": "https://www.atletismo-ext.com/imagenes/foto-compartir.jpg",
    "bannerScore": 4,
@@ -10206,7 +10206,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/san-silvestre-moscona-2026",
    "addedAt": "2026-12-13",
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "mediaChecked": "2026-12-28",
    "cambio": {
     "t": "2026-12-30T03:25+00:00",
@@ -10246,7 +10246,7 @@
    "official": true,
    "url": "https://dorsal1.com/producto/iv-san-silvestre-motillana/",
    "addedAt": "2026-11-21",
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "km": "5 km",
@@ -10319,7 +10319,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-naronesa-a-trintaeundoce-naron-a-coruna-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -10341,7 +10341,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-11-26",
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "checkedAt": "2026-12-31",
    "km": "5 km",
    "mediaChecked": "2026-12-26",
@@ -10368,7 +10368,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-olite-olite-navarra-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -10386,7 +10386,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-ourensa-ourense-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -10406,7 +10406,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-palentina-palencia-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": false,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://running.life/en/event/san-silvestre-promueve-palencia"
@@ -10450,7 +10450,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-palma-palmilla-malaga-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": false,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://running.life/en/event/carrera-san-silvestre-palma-palmilla"
@@ -10530,7 +10530,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-pola-de-laviana-pola-de-laviana-asturias-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -10550,7 +10550,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-12-06",
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "checkedAt": "2026-12-31",
    "km": "5 km",
    "mediaChecked": "2026-12-21",
@@ -10583,7 +10583,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/san-silvestre-seguntina-2026",
    "addedAt": "2026-11-28",
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "signup": true,
@@ -10623,7 +10623,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-sevillana-sevilla-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -10643,7 +10643,7 @@
    "official": true,
    "url": "https://cronomancha.pi-entries.com/es/evento/san-silvestre-las-mesas-2026",
    "addedAt": "2026-12-13",
-   "revisada": "2027-01-02T03:06+00:00",
+   "revisada": "2027-01-02T03:22+00:00",
    "mediaChecked": "2026-12-28",
    "cambio": {
     "t": "2026-12-28T02:22+00:00",
@@ -10725,7 +10725,7 @@
    "official": true,
    "url": "https://carreras.dxtchiprun.es/carrera/san-silvestre-tomellosera-2026",
    "addedAt": "2026-11-23",
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "regResolved": "2026-12-30",
@@ -10761,7 +10761,7 @@
    "official": true,
    "url": "https://inscripciones.runvasport.es/inscripcion/xi-san-silvestre-toresana/",
    "addedAt": "2026-12-02",
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "regulation": "https://inscripciones.runvasport.es/inscripcion/xi-san-silvestre-toresana/reglamento/",
@@ -10846,7 +10846,7 @@
    "official": true,
    "url": "https://idjinscripciones.burgos.es/inscripcion/v-san-silvestre-valle-de-valdivielso/",
    "addedAt": "2026-11-27",
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "regulation": "https://idjinscripciones.burgos.es/inscripcion/v-san-silvestre-valle-de-valdivielso/reglamento/",
@@ -10888,7 +10888,7 @@
    "official": true,
    "url": "https://www.carreirasgalegas.com/events/san-silvestre-vigo-2026/AmkK7Em4",
    "addedAt": "2026-11-14",
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-29",
    "cambio": {
     "t": "2026-11-14T03:08+00:00",
@@ -10965,7 +10965,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-zaragozana-el-rincon-zaragoza-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -11025,7 +11025,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-de-arroniz-arroniz-navarra-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -11043,7 +11043,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-de-aviles-aviles-asturias-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -11061,7 +11061,7 @@
    "source": "https://sportplan.es/es/events/bilbao-rekalde-san-silvestre-bilbao-bizkaia-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -11124,7 +11124,7 @@
    "official": true,
    "url": "https://www.chipserena.es/web-evento/14323-xii-san-silvestre-de-campanario",
    "addedAt": "2026-12-10",
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "km": "5 km",
@@ -11161,7 +11161,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-de-castro-urdiales-castro-urdiales-cantabria-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -11179,7 +11179,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-de-galdakao-galdakao-bizkaia-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -11197,7 +11197,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-de-gama-gama-cantabria-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -11256,7 +11256,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-de-lardero-lardero-la-rioja-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -11280,7 +11280,7 @@
    "alt": [
     "https://running.life/en/event/san-silvestre-de-las-rozas"
    ],
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "banner": "https://deporticket.blob.core.windows.net/deporticket/26-cartel/261231-xv-san-silvestre-de-las-rozas-cartel.jpg",
    "bannerScore": 9,
@@ -11309,7 +11309,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-de-lekeitio-lekeitio-bizkaia-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -11327,7 +11327,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-de-lerin-lerin-navarra-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -11345,7 +11345,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-de-llanes-llanes-asturias-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -11366,7 +11366,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-de-logrono-logrono-la-rioja-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": false,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://running.life/en/event/carrera-san-silvestre-de-logrono"
@@ -11411,7 +11411,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-de-lorca-lorca-murcia-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -11429,7 +11429,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-club-fluvial-de-lugo-lugo-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -11449,7 +11449,7 @@
    "official": true,
    "url": "https://cronomancha.pi-entries.com/es/evento/53-san-silvestre-de-membrilla-2026",
    "addedAt": "2026-11-29",
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "banner": "https://pi-entries.com/img/eventos/membrilla.jpg",
@@ -11484,7 +11484,7 @@
    "checkedAt": "2026-12-31",
    "banner": "https://wsrv.nl/?url=https%3A%2F%2Fdeporticket.blob.core.windows.net%2Fdeporticket%2F26-cartel%2F261231-la-iv-san-silvestre-de-mohedas-de-la-jara-cartel.jpg&w=800&we&output=webp&maxage=7d",
    "bannerScore": 9,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-23",
    "km": "5 km",
    "changedAt": "2026-12-27",
@@ -11517,7 +11517,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-de-navacerrada-navacerrada-madrid-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -11539,7 +11539,7 @@
    "official": true,
    "url": "https://www.carreirasgalegas.com/events/v-san-silvestre-de-neda/AmkKpEm4",
    "addedAt": "2026-12-16",
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "km": "5 km",
@@ -11570,7 +11570,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-de-pamplona-pamplona-navarra-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": false,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://running.life/en/event/san-silvestre-pamplona-iruna"
@@ -11611,7 +11611,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-11-17",
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "checkedAt": "2026-12-31",
    "km": "5 km",
    "mediaChecked": "2026-12-17",
@@ -11638,7 +11638,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-de-pontevedra-pontevedra-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -11662,7 +11662,7 @@
    "alt": [
     "https://running.life/en/event/san-silvestre-santander"
    ],
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "km": "5 km",
    "changedAt": "2026-10-29",
@@ -11695,7 +11695,7 @@
    "official": true,
    "url": "https://www.carreirasgalegas.com/events/san-silvestre-de-santiago-2026/omrYMdl2",
    "addedAt": "2026-12-10",
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "km": "5 km",
@@ -11726,7 +11726,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-11-21",
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-21",
    "cambio": {
     "t": "2026-11-21T03:28+00:00",
@@ -11754,7 +11754,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-de-viana-viana-navarra-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -11772,7 +11772,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-de-vitoria-gasteiz-vitoria-alava-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -11793,7 +11793,7 @@
    "official": true,
    "url": "https://www.inscripcions.cat/ssavinyo2026/",
    "addedAt": "2026-11-26",
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "checkedAt": "2026-12-31",
    "km": "10 km · 5 km",
    "mediaChecked": "2026-12-26",
@@ -11833,7 +11833,7 @@
    "source": "https://sportplan.es/es/events/hidrobal-sant-silvestre-calvianera-calvia-islas-baleares-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": true,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -11854,7 +11854,7 @@
    "official": true,
    "url": "https://iter5.cat/inscripcions/formCursa.php?id=2309",
    "addedAt": "2026-11-21",
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "regulation": "https://iter5.cat/cursaFiles/SANT_SILVESTRE_CERVERINA/ReglamentSantSilvestreCerverina2026.pdf",
@@ -11892,7 +11892,7 @@
    "source": "https://sportplan.es/es/events/sant-silvestre-ciutat-de-castello-castellon-de-la-plana-castellon-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": false,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://running.life/en/event/carrera-de-sant-silvestre-ciutat-de-castello"
@@ -11934,7 +11934,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/19a-sant-silvestre-montblanquina-per-la-marato-3cat",
    "addedAt": "2026-11-28",
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "checkedAt": "2026-12-31",
    "nosite": false,
    "signup": true,
@@ -11975,7 +11975,7 @@
    "alt": [
     "https://running.life/en/event/cursa-sant-silvestre-de-girona"
    ],
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-10-27",
    "regulation": "https://web.girona.cat/ssilvestre/reglament",
    "regResolved": "2026-12-24",
@@ -12018,7 +12018,7 @@
    "source": "https://sportplan.es/es/events/sant-silvestre-de-lleida-lleida-es-2026-12-31",
    "checkedAt": "2026-12-31",
    "nosite": false,
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://running.life/en/event/sant-silvestre-de-lleida"
@@ -12426,7 +12426,7 @@
    "official": true,
    "url": "https://www.babelsport.com/evento/invierno-alquerias-2027/Reglamento/",
    "addedAt": "2026-11-17",
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "checkedAt": "2026-11-17",
    "nosite": false,
    "regulation": "https://www.babelsport.com/userfiles/seccion-507-e748ac6f8974593673532963.pdf",
@@ -12462,7 +12462,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-12-23",
-   "revisada": "2027-01-02T03:07+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-23",
    "cambio": {
     "t": "2026-12-30T03:25+00:00",
@@ -12499,7 +12499,7 @@
    "official": true,
    "url": "https://inscripciones.runvasport.es/inscripcion/xii-carrera-de-las-cuatro-catedrales-medina-de-rioseco/",
    "addedAt": "2026-12-02",
-   "revisada": "2027-01-02T03:08+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "checkedAt": "2026-12-27",
    "nosite": false,
    "regulation": "https://inscripciones.runvasport.es/inscripcion/xii-carrera-de-las-cuatro-catedrales-medina-de-rioseco/reglamento/",
@@ -12542,7 +12542,7 @@
    "official": true,
    "url": "https://deportime.es/events/i-carrera-san-silvestre-mentesana/",
    "addedAt": "2026-11-22",
-   "revisada": "2027-01-02T03:08+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "checkedAt": "2027-01-02",
    "nosite": false,
    "km": "5 km",
@@ -12574,7 +12574,7 @@
    "source": "https://sportplan.es/es/events/carrera-popular-reyes-magos-madrid-es-2027-01-02",
    "checkedAt": "2027-01-02",
    "nosite": true,
-   "revisada": "2027-01-02T03:08+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -12592,7 +12592,7 @@
    "source": "https://sportplan.es/es/events/carrera-de-reyes-san-esteban-de-pravia-muros-de-nalon-asturias-es-2027-01-02",
    "checkedAt": "2027-01-02",
    "nosite": true,
-   "revisada": "2027-01-02T03:08+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -12614,7 +12614,7 @@
    "official": true,
    "url": "https://cursa-la-torronada05.webnode.es/",
    "addedAt": "2026-10-28",
-   "revisada": "2027-01-02T03:08+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "checkedAt": "2027-01-02",
    "nosite": false,
    "regResolved": "2026-12-31",
@@ -12647,7 +12647,7 @@
    "source": "https://sportplan.es/es/events/san-silvestre-chestana-cheste-valencia-es-2027-01-02",
    "checkedAt": "2027-01-02",
    "nosite": true,
-   "revisada": "2027-01-02T03:08+00:00",
+   "revisada": "2027-01-02T03:23+00:00",
    "mediaChecked": "2026-12-26",
    "resultadosAt": "2027-01-02"
   },
@@ -12670,7 +12670,7 @@
    "official": true,
    "url": "https://www.alcanzatumeta.es/xii-carrera-del-nino-2027",
    "addedAt": "2026-11-23",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2026-11-23",
    "nosite": false,
    "regulation": "https://alcanzatumeta.es/uploads/Reglamento/b09d9118109bdaf8705258a6e1cb016413693dc4755440b0.pdf",
@@ -12705,7 +12705,7 @@
    "source": "https://sportplan.es/es/events/carrera-del-roscon-cobisa-toledo-es-2027-01-03",
    "checkedAt": "2026-12-27",
    "nosite": false,
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://running.life/en/event/carrera-del-roscon-yebes-valdeluz",
@@ -12755,7 +12755,7 @@
    "km": "5 km",
    "changedAt": "2026-12-30",
    "inscripcionAt": "2027-01-02",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "route": "https://www.corresolidaris.org/wp-content/uploads/2024/10/Recorregut-cursa-5k.jpg",
    "kmRevisar": "",
    "checkedAt": "2026-12-15",
@@ -12800,7 +12800,7 @@
    "official": true,
    "url": "https://www.alcanzatumeta.es/ii-navirun-santomera",
    "addedAt": "2026-12-07",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2026-12-07",
    "nosite": false,
    "regulation": "https://alcanzatumeta.es/uploads/Reglamento/b6fba1ffbfa10e0bdcd5f70837d0acbf871671987ffca71a.pdf",
@@ -12835,7 +12835,7 @@
    "source": "https://sportplan.es/es/events/5k-de-salinas-salinas-asturias-es-2027-01-03",
    "checkedAt": "2027-01-02",
    "nosite": false,
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://running.life/en/event/5-km-de-salinas",
@@ -12876,7 +12876,7 @@
    "official": true,
    "url": "https://olarivers.com/eventos/i-carrera-san-silvestre-de-ecija/",
    "addedAt": "2026-11-17",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2026-12-27",
    "nosite": false,
    "regResolved": "2026-12-27",
@@ -12910,13 +12910,13 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/xi-san-silvestre-de-ciempozuelos-2026",
    "addedAt": "2026-11-28",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-02",
    "nosite": false,
    "km": "10 km",
    "mediaChecked": "2026-12-28",
    "cambio": {
-    "t": "2027-01-02T02:55+00:00",
+    "t": "2027-01-02T03:09+00:00",
     "c": [
      "inscripcion"
     ],
@@ -12954,7 +12954,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-12-22",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-22",
    "cambio": {
     "t": "2026-12-22T03:39+00:00",
@@ -12985,7 +12985,7 @@
    "official": true,
    "url": "https://inscripciones.runvasport.es/inscripcion/xxv-carrera-de-navidad-xii-legua-las-4-torres-villa-de-paredes/",
    "addedAt": "2026-12-16",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-02",
    "nosite": false,
    "regulation": "https://inscripciones.runvasport.es/inscripcion/xxv-carrera-de-navidad-xii-legua-las-4-torres-villa-de-paredes/reglamento/",
@@ -13026,10 +13026,10 @@
    "official": true,
    "url": "https://montureventos.com/eventos/carrera-de-navidad-de-olula-del-rio/",
    "addedAt": "2026-11-20",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-20",
    "cambio": {
-    "t": "2027-01-02T02:55+00:00",
+    "t": "2027-01-02T03:09+00:00",
     "c": [
      "inscripcion"
     ],
@@ -13062,7 +13062,7 @@
    "official": true,
    "url": "https://www.chiplevante.com/es/prueba/carrera-de-reyes-de-san-fulgencio-1005-2027",
    "addedAt": "2026-11-03",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-02",
    "nosite": false,
    "regulation": "https://www.chiplevante.com/files/documentacion/REGLAMENTOMENORESSANFULGENCIO2027.pdf",
@@ -13101,7 +13101,7 @@
    "source": "https://sportplan.es/es/events/carrera-de-reyes-de-yuncler-yuncler-toledo-es-2027-01-03",
    "checkedAt": "2027-01-02",
    "nosite": true,
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-26"
   },
   {
@@ -13120,7 +13120,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-11-20",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-20",
    "cambio": {
     "t": "2026-11-20T03:43+00:00",
@@ -13151,7 +13151,7 @@
    "official": true,
    "url": "https://www.hj-crono.es/eventos/cursa-de-reis-santa-magdalena-2027",
    "addedAt": "2026-11-16",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-02",
    "nosite": false,
    "km": "5 km",
@@ -13185,7 +13185,7 @@
    "official": true,
    "url": "https://xeventsports.com/la-cursa-del-tio-premia/",
    "addedAt": "2026-11-20",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-20",
    "cambio": {
     "t": "2026-12-31T03:33+00:00",
@@ -13224,7 +13224,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-12-05",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-20",
    "cambio": {
     "t": "2026-12-05T03:49+00:00",
@@ -13256,7 +13256,7 @@
    "official": true,
    "url": "https://www.athleticevents.net/cursa/8a-sant-silvestre-solidaria-l-arboc-banyeres-546",
    "addedAt": "2026-12-14",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-02",
    "nosite": false,
    "km": "10 km · 5 km",
@@ -13297,7 +13297,7 @@
    "official": true,
    "url": "https://www.buscametas.com/ticket/5k-sopuerta-2027/",
    "addedAt": "2026-12-21",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-02",
    "nosite": false,
    "regulation": "https://www.buscametas.com/datos/ticket/1409_reglamento_20261217111530.pdf",
@@ -13336,7 +13336,7 @@
    "official": true,
    "url": "https://www.orycronsport.com/competiciones/52204",
    "addedAt": "2026-12-14",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-02",
    "nosite": false,
    "signup": true,
@@ -13376,7 +13376,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-11-26",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-02",
    "km": "5 km",
    "mediaChecked": "2026-12-26",
@@ -13417,7 +13417,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-12-07",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-02",
    "nosite": true,
    "km": "15 km · 7 km",
@@ -13446,7 +13446,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-12-05",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-20",
    "cambio": {
     "t": "2026-12-05T03:49+00:00",
@@ -13477,7 +13477,7 @@
    "official": true,
    "url": "https://web.faalive.com/ch/2027/14568/",
    "addedAt": "2026-11-03",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2027-01-02",
    "cambio": {
     "t": "2026-11-03T03:55+00:00",
@@ -13509,7 +13509,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-11-29",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-02",
    "mediaChecked": "2026-12-29",
    "cambio": {
@@ -13540,7 +13540,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-11-29",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-02",
    "mediaChecked": "2026-12-29",
    "cambio": {
@@ -13575,7 +13575,7 @@
    "official": true,
    "url": "https://www.curses.cat/santsilvestrecnc2027/",
    "addedAt": "2026-11-20",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-20",
    "cambio": {
     "t": "2026-12-31T14:07+00:00",
@@ -13616,7 +13616,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/carrera-de-reyes-5k-san-esteban-2027",
    "addedAt": "2026-12-12",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-27",
    "cambio": {
     "t": "2026-12-20T01:25+00:00",
@@ -13656,7 +13656,7 @@
    "alt": [
     "https://running.life/en/event/legua-urbana-nocturna-la-bellota-banos-de-la-encina"
    ],
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "price": "4–10 €",
    "km": "5 km",
    "changedAt": "2027-01-01",
@@ -13693,7 +13693,7 @@
    "url": "",
    "addedAt": "2026-10-23",
    "checkedAt": "2027-01-02",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-26",
    "changedAt": "2026-11-07",
    "cambio": {
@@ -13724,7 +13724,7 @@
    "official": true,
    "url": "https://atletismofaa.es/campeonatos/xxviii-carrera-nocturna-san-antonio-abad-2027",
    "addedAt": "2026-12-28",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-28",
    "cambio": {
     "t": "2026-12-28T14:07+00:00",
@@ -13761,7 +13761,7 @@
     "https://runedia.mundodeportivo.com/carrera/xvii-carrera-popular-villa-de-muel-2027/202710052/",
     "https://www.carreraspopulares.com/carrera/carrera-popular-villa-de-muel"
    ],
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-26",
    "km": "42,195 km",
    "changedAt": "2026-12-28",
@@ -13802,7 +13802,7 @@
     "https://runedia.mundodeportivo.com/carrera/cursa-mar-i-murtra-20km-2027/202710048/",
     "https://runedia.mundodeportivo.com/carrera/cursa-mar-i-murtra-10km-2027/202710047/"
    ],
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-23",
    "checkedAt": "2027-01-02",
    "bannerScore": 4,
@@ -13827,7 +13827,7 @@
    "source": "https://sportplan.es/es/events/crematorrons-miami-platja-montroig-tarragona-es-2027-01-10",
    "checkedAt": "2027-01-02",
    "nosite": true,
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://runedia.mundodeportivo.com/carrera/crematorrons-2027-a-breda-14km24km-2027/202710070/"
@@ -13863,7 +13863,7 @@
    "official": true,
    "url": "https://www.cruzandolameta.es/ver/relevos-por-equipos-la-alqueria-2027---2644/",
    "addedAt": "2026-10-31",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-02",
    "nosite": false,
    "km": "30 km · 5 km",
@@ -13899,7 +13899,7 @@
    "banner": "https://elitechip.twic.pics/image/5704007?twic=v1/cover=1200x630",
    "bannerScore": 4,
    "inscripcionAt": "2027-01-02",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-11-08",
    "kmRevisar": "",
    "checkedAt": "2027-01-02",
@@ -13935,7 +13935,7 @@
    "source": "https://sportplan.es/es/events/media-maraton-paraiso-salado-san-pedro-del-pinatar-murcia-es-2027-01-10",
    "checkedAt": "2026-11-21",
    "nosite": false,
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://running.life/en/event/media-maraton-paraiso-salado"
@@ -13987,7 +13987,7 @@
     "https://running.life/en/event/mitja-marato-de-sitges",
     "https://www.carreraspopulares.com/carrera/mitja-marato-de-sitges"
    ],
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "route": "http://www.zonavipevents.com/wp-content/uploads/2025/09/CIRCUITO-mms-copia-baja.jpg",
    "checkedAt": "2026-10-27",
    "banner": "https://www.zonavipevents.com/wp-content/uploads/2026/10/CABECERA-PAGINA-MITJA-SITGES-2027-copia.jpg",
@@ -14074,7 +14074,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-12-11",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-26",
    "cambio": {
     "t": "2026-12-11T11:47+00:00",
@@ -14112,7 +14112,7 @@
    "inscripcionAt": "2027-01-02",
    "regResolved": "2026-12-26",
    "regChecked": "2026-12-26",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2026-10-27",
    "banner": "https://alcanzatumeta.es/uploads/Cartel/e4ea3079f3cc5f34f72e3268be0cf633.png",
    "bannerScore": 9,
@@ -14158,7 +14158,7 @@
     "https://running.life/en/event/mitja-badia-de-roses",
     "https://runedia.mundodeportivo.com/carrera/mitja-badia-de-roses-2027/202710061/"
    ],
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-23",
    "kmRevisar": "",
    "checkedAt": "2026-10-27",
@@ -14192,7 +14192,7 @@
    "official": true,
    "url": "https://www.cinccims.cat/",
    "addedAt": "2026-10-28",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-02",
    "nosite": false,
    "regulation": "https://www.cinccims.cat/cinc-cims-cim-2027-run4em/reglaments/",
@@ -14253,7 +14253,7 @@
     "https://running.life/en/event/trofeo-paris-de-atletismo",
     "https://www.carreraspopulares.com/carrera/trofeo-paris"
    ],
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-23",
    "kmRevisar": "",
    "checkedAt": "2027-01-02",
@@ -14284,7 +14284,7 @@
    "official": true,
    "url": "https://www.conxip.com/eventos/detalle/3386",
    "addedAt": "2026-12-29",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-29",
    "cambio": {
     "t": "2027-01-01T14:07+00:00",
@@ -14325,7 +14325,7 @@
    "source": "https://sportplan.es/es/events/vuelta-pedestre-a-tres-cantos-tres-cantos-madrid-es-2027-01-10",
    "checkedAt": "2027-01-02",
    "nosite": false,
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-26",
    "alt": [
     "https://running.life/en/event/vuelta-pedestre-a-tres-cantos",
@@ -14363,7 +14363,7 @@
    "official": true,
    "url": "https://www.jaberga.com/cursareis",
    "addedAt": "2026-10-25",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "nosite": false,
    "banner": "https://www.jaberga.com/_astro/cursa-reis-arribada.gB-GR-Li_EpOAU.jpg",
    "bannerScore": 4,
@@ -14411,7 +14411,7 @@
    "official": true,
    "url": "https://www.alcanzatumeta.es/xii-carrera-solidaria-la-geoda-pulpi-2027",
    "addedAt": "2026-12-07",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2026-12-07",
    "nosite": false,
    "regulation": "https://alcanzatumeta.es/uploads/Reglamento/5a807b495acc056a81cf8823cd2f41264db951e91449e218.pdf",
@@ -14445,7 +14445,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-11-10",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-25",
    "cambio": {
     "t": "2026-11-10T04:19+00:00",
@@ -14480,7 +14480,7 @@
    "banner": "https://www.herrikrosa.eus/carteles/cartel_deba.jpg",
    "changedAt": "2027-01-01",
    "inscripcionAt": "2027-01-02",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-23",
    "bannerScore": 10,
    "km": "10 km",
@@ -14525,7 +14525,7 @@
    "alt": [
     "https://sportmaniacs.com/es/races/la-navarclina-2027"
    ],
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "kmRevisar": "",
    "checkedAt": "2027-01-02",
    "mediaChecked": "2026-12-26",
@@ -14560,7 +14560,7 @@
    "official": true,
    "url": "https://inscripciones.croniussport.es/inscripcion/i-medio-maraton-vega-del-guadalquivir/",
    "addedAt": "2026-11-24",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-02",
    "nosite": false,
    "regulation": "https://inscripciones.croniussport.es/inscripcion/i-medio-maraton-vega-del-guadalquivir/reglamento/",
@@ -14599,7 +14599,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/40a-pujada-al-diposit",
    "addedAt": "2026-12-28",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-28",
    "cambio": {
     "t": "2027-01-01T03:30+00:00",
@@ -14636,7 +14636,7 @@
    "source": "https://sportplan.es/es/events/ruta-de-carlos-iii-ciudad-del-sol-ecija-sevilla-es-2027-01-10",
    "checkedAt": "2027-01-02",
    "nosite": true,
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-26"
   },
   {
@@ -14658,7 +14658,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-11-04",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-02",
    "km": "10 km · 5 km",
    "mediaChecked": "2026-12-19",
@@ -14689,10 +14689,10 @@
    "official": true,
    "url": "https://www.global-tempo.com/carreras.php?id=3342",
    "addedAt": "2026-12-28",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-28",
    "cambio": {
-    "t": "2027-01-02T02:55+00:00",
+    "t": "2027-01-02T03:09+00:00",
     "c": [
      "inscripcion"
     ],
@@ -14734,7 +14734,7 @@
    "inscripcionAt": "2027-01-02",
    "regResolved": "2026-12-26",
    "regChecked": "2026-12-26",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "route": "https://www.cronofinisher.com/images/biblioteca_eventos/768/reglamento-xii-circuito-runnavideno-vegas-bajas-2026-2027.pdf",
    "checkedAt": "2027-01-02",
    "banner": "https://www.cronofinisher.com/images/biblioteca_eventos/768/cartel-xii-circuito-runnavideno-50.jpg",
@@ -14742,7 +14742,7 @@
    "km": "12 km · 10 km · 8 km",
    "routeFrom": "oficial",
    "cambio": {
-    "t": "2027-01-02T02:55+00:00",
+    "t": "2027-01-02T03:09+00:00",
     "c": [
      "inscripcion"
     ],
@@ -14773,7 +14773,7 @@
    "url": "",
    "addedAt": "2026-10-21",
    "checkedAt": "2027-01-02",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-26",
    "km": "23 km · 15 km · 10 km",
    "changedAt": "2026-10-29",
@@ -14813,12 +14813,12 @@
    "alt": [
     "https://running.life/en/event/running-night-los-torunos/2027-01-10"
    ],
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-23",
    "checkedAt": "2027-01-02",
    "km": "21,097 km · 10 km",
    "cambio": {
-    "t": "2027-01-02T02:55+00:00",
+    "t": "2027-01-02T03:09+00:00",
     "c": [
      "inscripcion"
     ],
@@ -14855,7 +14855,7 @@
    "km": "10,6 km · 5 km",
    "inscripcionAt": "2027-01-02",
    "inscripcion": "abierta",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "kmRevisar": "",
    "checkedAt": "2027-01-02",
    "mediaChecked": "2026-12-26",
@@ -14883,7 +14883,7 @@
    "official": true,
    "url": "https://sportmaniacs.com/es/services/inscription/xvi-marcha-do-cocido",
    "addedAt": "2026-11-17",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2027-01-01",
    "inscripcionAt": "2027-01-02",
    "cambio": {
@@ -14920,7 +14920,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/la-paulina-40-cursa-popular-de-polinya",
    "addedAt": "2026-11-15",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-30",
    "cambio": {
     "t": "2026-12-28T02:22+00:00",
@@ -14958,7 +14958,7 @@
    "official": true,
    "url": "https://inscripciones.cronorunner.com/evento/sant-roquense-2027",
    "addedAt": "2026-11-14",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-29",
    "cambio": {
     "t": "2026-11-14T14:07+00:00",
@@ -14996,21 +14996,16 @@
    "changedAt": "2027-01-02",
    "bannerScore": 9,
    "inscripcionAt": "2027-01-02",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-23",
    "km": "10 km",
    "cambio": {
     "t": "2027-01-02T02:55+00:00",
     "c": [
-     "inscripcion"
-    ],
-    "inscAntes": ""
+     "banner"
+    ]
    },
-   "iaAt": "2027-01-02",
-   "inscripcion": "agotada",
-   "ia": [
-    "inscripcion"
-   ]
+   "iaAt": "2027-01-02"
   },
   {
    "name": "Cros Popular de les Franqueses del Vallès",
@@ -15034,7 +15029,7 @@
    "regResolved": "2026-12-26",
    "inscripcionAt": "2026-12-30",
    "regChecked": "2026-12-26",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-26",
    "km": "5 km",
    "cambio": {
@@ -15063,7 +15058,7 @@
    "official": true,
    "url": "https://sportmaniacs.com/es/services/inscription/entrenamientos-al-10kfem-con-serrano-2027",
    "addedAt": "2026-12-31",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-31",
    "inscripcionAt": "2027-01-02",
    "inscripcion": "abierta",
@@ -15103,7 +15098,7 @@
    "official": true,
    "url": "https://sportmaniacs.com/es/services/inscription/28ordf-carrera-popular-galapagos-3f",
    "addedAt": "2026-12-30",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "inscripcionAt": "2027-01-02",
    "cambio": {
     "t": "2027-01-01T03:30+00:00",
@@ -15231,7 +15226,7 @@
    "official": true,
    "url": "https://sportmaniacs.com/es/services/inscription/xv-transcandamia-2027",
    "addedAt": "2026-11-06",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-11-06",
    "banner": "https://s3.eu-west-1.amazonaws.com/sm-fotos.sportmaniacs.com/back/resize/960x0x0_Transcandamia_fb_perfil%20170x170.jpg",
    "bannerScore": 3,
@@ -15278,7 +15273,7 @@
    "bannerScore": 4,
    "inscripcionAt": "2027-01-02",
    "inscripcion": "abierta",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-23",
    "kmRevisar": "",
    "checkedAt": "2026-10-27",
@@ -15317,7 +15312,7 @@
     "https://sportmaniacs.com/es/races/xv-edicin-de-la-media-maratn-los-barruecos",
     "https://www.carreraspopulares.com/carrera/media-maraton-popular-los-barruecos"
    ],
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-23",
    "kmRevisar": "",
    "checkedAt": "2026-10-27"
@@ -15371,7 +15366,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/i-carrera-solidaria-cofradia-de-los-dolores",
    "addedAt": "2026-11-08",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2026-11-08",
    "nosite": false,
    "signup": true,
@@ -15405,7 +15400,7 @@
    "official": true,
    "url": "https://montureventos.com/eventos/senderismo-y-carrera-solidaria-todos-con-martin/",
    "addedAt": "2026-11-13",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2026-12-04",
    "km": "10 km",
    "mediaChecked": "2026-12-28",
@@ -15443,7 +15438,7 @@
    "official": true,
    "url": "https://www.herrikrosa.eus/VerInscritos2.asp?carrera=926&Submit=Bidali",
    "addedAt": "2026-12-30",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-30",
    "cambio": {
     "t": "2027-01-01T03:30+00:00",
@@ -15546,7 +15541,7 @@
    "regResolved": "2026-12-26",
    "inscripcionAt": "2027-01-02",
    "regChecked": "2026-12-26",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-10-24",
    "route": "https://www.cursamercabarna.cat/wp-content/uploads/2026/10/recorregut-web.png",
    "kmRevisar": "",
@@ -15571,7 +15566,7 @@
    "official": true,
    "url": "https://camollet.cat/",
    "addedAt": "2026-10-27",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "regulation": "https://assets.ctfassets.net/8rp1uuyxnm8g/7lShD021W2i2vZm9bWRg0r/7246dcdd2220bcb7a4f38a882e5305a7/Regalment_regim_intern_CAMollet.pdf",
@@ -15608,7 +15603,7 @@
    "official": true,
    "url": "https://sportmaniacs.com/es/services/inscription/xiv-carrera-popular-paces",
    "addedAt": "2026-11-30",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "signup": true,
@@ -15803,7 +15798,7 @@
    "official": true,
    "url": "https://www.dorsalchip.es/carrera/2027/1/23/CARRERA_NOCTURNA_SAN_ANTON.aspx",
    "addedAt": "2026-12-24",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-24",
    "cambio": {
     "t": "2027-01-01T03:30+00:00",
@@ -15844,7 +15839,7 @@
    "km": "5 km",
    "changedAt": "2026-12-15",
    "inscripcionAt": "2027-01-02",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-23",
    "kmRevisar": "",
    "checkedAt": "2027-01-01",
@@ -15877,7 +15872,7 @@
    "official": true,
    "url": "https://inscripciones.chronotrackcanarias.com/inscripcion/carrera-nocturna-santiago-del-teide-2027/",
    "addedAt": "2026-12-20",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "regulation": "https://inscripciones.chronotrackcanarias.com/inscripcion/carrera-nocturna-santiago-del-teide-2027/reglamento/",
@@ -15940,7 +15935,7 @@
    "official": true,
    "url": "https://www.lainvernal.motorlandaragon.com/inw-running",
    "addedAt": "2026-12-06",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2026-12-06",
    "nosite": false,
    "regulation": "https://www.lainvernal.motorlandaragon.com/inw-reglamento",
@@ -15980,7 +15975,7 @@
    "inscripcionAt": "2027-01-02",
    "regResolved": "2026-12-26",
    "regChecked": "2026-12-26",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "route": "https://www.google.com/maps/d/viewer?mid=1EFmTnkvIm7EjwSGV59e5Bto-HFgxLFo",
    "kmRevisar": "",
    "banner": "https://cursesplaestany.cat/wp-content/uploads/2024/12/cartell.jpeg",
@@ -16042,7 +16037,7 @@
    "official": true,
    "url": "https://www.todofondo.net/prueba/ver/xvi-carrera-popular-espartanos-del-alquian---716/",
    "addedAt": "2026-11-06",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-11-06",
    "cambio": {
     "t": "2026-11-07T14:07+00:00",
@@ -16088,7 +16083,7 @@
    "official": true,
    "url": "https://www.alcanzatumeta.es/carrera-urbana-10k-y-5k-ciudad-de-alhama-2027",
    "addedAt": "2026-12-22",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-22",
    "cambio": {
     "t": "2026-12-22T03:39+00:00",
@@ -16140,7 +16135,7 @@
     "https://running.life/en/event/media-maraton-entreparques-la-rinconada",
     "https://www.carreraspopulares.com/carrera/media-maraton-entreparques-la-rinconada"
    ],
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-23",
    "checkedAt": "2026-12-22",
    "km": "21,097 km",
@@ -16171,7 +16166,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/malaga-en-marcha-contra-el-cancer-2027",
    "addedAt": "2026-11-28",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-28",
    "cambio": {
     "t": "2026-11-28T04:13+00:00",
@@ -16216,7 +16211,7 @@
    "inscripcionAt": "2027-01-02",
    "regResolved": "2026-12-26",
    "regChecked": "2026-12-26",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "kmRevisar": "",
    "checkedAt": "2026-10-27",
    "banner": "https://elitechip.twic.pics/image/5705122?twic=v1/cover=1200x630",
@@ -16262,7 +16257,7 @@
     "https://running.life/en/event/la-mitja-marato-internacional-de-granollers",
     "https://www.carreraspopulares.com/carrera/la-mitja"
    ],
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "route": "https://lamitja.cat/wp-content/uploads/2026/04/mapa-sortida-arribada-mitja-2025-03.webp",
    "kmRevisar": "",
    "checkedAt": "2026-12-08",
@@ -16298,7 +16293,7 @@
    "changedAt": "2026-10-27",
    "inscripcionAt": "2027-01-02",
    "inscripcion": "abierta",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-23",
    "otraFecha": "2027-01-23",
    "official_guess": "https://web.rockthesport.com/es/event/mitja-marato-internacional-santa-pola-2027",
@@ -16331,7 +16326,7 @@
    "official": true,
    "url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9040",
    "addedAt": "2026-11-18",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2026-12-09",
    "nosite": false,
    "signup": true,
@@ -16369,7 +16364,7 @@
    "official": true,
    "url": "https://correfundacionpuertos.es/",
    "addedAt": "2026-11-26",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "regulation": "https://correfundacionpuertos.es/reglamento/",
@@ -16411,7 +16406,7 @@
    "inscripcionAt": "2027-01-02",
    "regResolved": "2026-12-26",
    "regChecked": "2026-12-26",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "route": "https://osandarines.com/wp-content/uploads/2025/09/RECORRIDO-10K-Y-5K-.jpg",
    "kmRevisar": "",
    "mediaChecked": "2026-10-27",
@@ -16456,7 +16451,7 @@
    "inscripcionAt": "2027-01-02",
    "inscripcion": "abierta",
    "regChecked": "2026-12-26",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-23",
    "kmRevisar": "",
    "checkedAt": "2026-10-27"
@@ -16483,7 +16478,7 @@
    "inscripcionAt": "2027-01-02",
    "regResolved": "2026-12-26",
    "regChecked": "2026-12-26",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "route": "https://www.cronofinisher.com/images/biblioteca_eventos/769/reglamento-xii-circuito-runnavideno-vegas-bajas-2026-2027.pdf",
    "mediaChecked": "2026-10-27",
    "banner": "https://www.cronofinisher.com/images/biblioteca_eventos/769/cartel-pueblonuevo-definitivo.jpg",
@@ -16517,7 +16512,7 @@
    "official": true,
    "url": "https://atletismofaa.es/campeonatos/i-carrera-popular-sanse-run-frigiliana-2027-2027",
    "addedAt": "2026-12-27",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-27",
    "cambio": {
     "t": "2027-01-01T03:30+00:00",
@@ -16551,7 +16546,7 @@
    "official": true,
    "url": "https://inscripciones.runvasport.es/inscripcion/xiv-carrera-popular-el-carpio/",
    "addedAt": "2026-12-17",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2027-01-01",
    "cambio": {
     "t": "2026-12-18T14:07+00:00",
@@ -16590,7 +16585,7 @@
    "official": true,
    "url": "https://fitters.es/media-maraton-la-palma-2026/",
    "addedAt": "2026-11-17",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "regulation": "http://fitters.es/wp-content/uploads/2026/10/REGLAMENTO-MEDIA-MARATON-LA-PALMA-2027-1.pdf",
@@ -16624,7 +16619,7 @@
    "official": true,
    "url": "https://sportmaniacs.com/es/services/inscription/sumatrail",
    "addedAt": "2026-12-02",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "signup": true,
@@ -16661,7 +16656,7 @@
    "official": true,
    "url": "https://sportmaniacs.com/es/services/inscription/xiv-carrera-san-antn-de-cuerva",
    "addedAt": "2026-12-30",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-30",
    "inscripcionAt": "2027-01-02",
    "inscripcion": "abierta",
@@ -16698,7 +16693,7 @@
    "official": true,
    "url": "https://sportmaniacs.com/es/services/inscription/xxxiv-pujada-al-puig-de-missa-2027",
    "addedAt": "2026-12-01",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "signup": true,
@@ -16870,7 +16865,7 @@
    "km": "10 km · 5 km",
    "changedAt": "2027-01-01",
    "inscripcionAt": "2027-01-02",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "route": "https://es.wikiloc.com/wikiloc/view.do?id=241038100",
    "kmRevisar": "",
    "checkedAt": "2027-01-01",
@@ -16909,7 +16904,7 @@
    "official": true,
    "url": "https://deportime.es/events/iii-edicion-carrera-nocturna-san-anton-arquillos-854/",
    "addedAt": "2026-12-20",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "km": "5 km",
@@ -16974,7 +16969,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/1793190041",
    "addedAt": "2026-11-29",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "signup": true,
@@ -17005,7 +17000,7 @@
    "official": true,
    "url": "https://sportmaniacs.com/es/services/inscription/marcha-solidaria-aqui-nadie-camina-solo",
    "addedAt": "2026-11-11",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "signup": true,
@@ -17046,7 +17041,7 @@
    "regResolved": "2026-12-26",
    "inscripcionAt": "2027-01-02",
    "regChecked": "2026-12-26",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "kmRevisar": "",
    "mediaChecked": "2026-12-26",
    "checkedAt": "2027-01-01",
@@ -17075,7 +17070,7 @@
    "official": true,
    "url": "https://www.babelsport.com/evento/Ronald-2027/Reglamento/",
    "addedAt": "2026-12-02",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2026-12-02",
    "nosite": false,
    "regulation": "https://www.babelsport.com/userfiles/seccion-504-2fe1e8c33e378d42a2d32d78.pdf",
@@ -17111,11 +17106,11 @@
    "checkedAt": "2027-01-01",
    "nosite": false,
    "changedAt": "2027-01-01",
-   "inscripcionAt": "2027-01-01",
+   "inscripcionAt": "2027-01-02",
    "alt": [
     "https://running.life/en/event/media-maraton-solidaria-la-cal-y-el-olivo"
    ],
-   "revisada": "2027-01-01T03:30+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "route": "https://calyolivo.blogspot.com/p/recorrido-y-desvio-alternativo-al.html",
    "banner": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEoPTPYdzYo6FPMjmBQWWCS0T2REJ5whtEcOMaOf6w8Y124WjpV_sEieUAxY0Z7Af2mCyKUK7qsMNewpwx3VP5MDQ1bQvvL2VBCPzUiWaQKJSreMIzciQp272rfQCkC5mDILOsubtlx0lCT_b5VVjYCwSXuuTUkHN6o1pB9Qe4OjKEuq69E7OMOpqzj0E/s1927/CARTEL%2048X68%20CM%20LCYEOL%202027%20conv%200.jpeg",
    "bannerScore": 10,
@@ -17145,7 +17140,7 @@
    "official": true,
    "url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8908",
    "addedAt": "2026-12-08",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "cambio": {
     "t": "2026-12-28T02:22+00:00",
     "c": [
@@ -17182,7 +17177,7 @@
    "official": true,
    "url": "https://sportmaniacs.com/es/services/inscription/ii-cursa-ud-ibiza",
    "addedAt": "2026-11-10",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "signup": true,
@@ -17232,7 +17227,7 @@
     "https://running.life/en/event/mitja-sant-cugat",
     "https://www.carreraspopulares.com/carrera/mitja-marato-sant-cugat"
    ],
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-23",
    "kmRevisar": "",
    "checkedAt": "2026-12-22",
@@ -17300,7 +17295,7 @@
    "alt": [
     "https://running.life/en/event/media-maraton-el-puerto-base-naval"
    ],
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "route": "https://es.wikiloc.com/rutas-carrera/media-maraton-el-puerto-301795939",
    "checkedAt": "2026-10-27",
    "km": "21,097 km · 10 km",
@@ -17345,7 +17340,7 @@
     "https://running.life/en/event/mitja-marato-ciutat-dalzira",
     "https://www.carreraspopulares.com/carrera/mitja-marato-ciutat-dalzira"
    ],
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-23",
    "kmRevisar": "",
    "checkedAt": "2026-12-22",
@@ -17374,7 +17369,7 @@
    "official": true,
    "url": "https://sportmaniacs.com/es/services/inscription/xxviii-media-maratn-ciudad-de-dos-hermanas-ldquotierra-y-olivordquo",
    "addedAt": "2026-12-11",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2026-12-11",
    "nosite": false,
    "signup": true,
@@ -17415,7 +17410,7 @@
    "bannerScore": 9,
    "inscripcionAt": "2027-01-02",
    "inscripcion": "abierta",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-23",
    "km": "6 km",
    "changedAt": "2026-12-05",
@@ -17452,7 +17447,7 @@
    "inscripcion": "cerrada",
    "regResolved": "2026-12-26",
    "regChecked": "2026-12-26",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-10-24",
    "route": "https://multiesport.es/wp-content/uploads/2025/10/circuito-mtb-valencia-2025.jpg",
    "kmRevisar": "",
@@ -17483,7 +17478,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-11-06",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-21",
    "inscripcionAt": "2027-01-02",
    "inscripcion": "abierta",
@@ -17545,7 +17540,7 @@
    "official": true,
    "url": "https://www.global-tempo.com/carreras.php?id=3332",
    "addedAt": "2026-12-02",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2026-12-02",
    "nosite": false,
    "signup": true,
@@ -17606,7 +17601,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/46-idiazabalgo-herri-krosa-2027",
    "addedAt": "2026-11-01",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "signup": true,
@@ -17654,7 +17649,7 @@
    "bannerScore": 4,
    "inscripcionAt": "2027-01-02",
    "inscripcion": "abierta",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-23",
    "kmRevisar": "",
    "checkedAt": "2027-01-01",
@@ -17691,7 +17686,7 @@
    "changedAt": "2026-10-27",
    "inscripcionAt": "2027-01-02",
    "inscripcion": "abierta",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-23",
    "kmRevisar": "",
    "checkedAt": "2027-01-01",
@@ -17722,7 +17717,7 @@
    "url": "https://cursasantantoni.cat/",
    "addedAt": "2026-10-21",
    "checkedAt": "2027-01-01",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-11",
    "nosite": false,
    "regResolved": "2026-12-28",
@@ -17760,7 +17755,7 @@
    "official": true,
    "url": "https://www.cursadesantblai.cat/11a-cursa-agro-llobera-sant-blai/reglament",
    "addedAt": "2026-12-06",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "regulation": "https://www.cursadesantblai.cat/11a-cursa-agro-llobera-sant-blai/reglament",
@@ -17797,7 +17792,7 @@
    "official": true,
    "url": "https://curses.cat/donalescala2027/",
    "addedAt": "2026-12-10",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "regulation": "https://curses.cat/donalescala2027/reglament.pdf",
@@ -17830,7 +17825,7 @@
    "official": true,
    "url": "https://uno.es/carreras/en-logrono-se-corre-2027-10km-5km",
    "addedAt": "2026-11-26",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "regulation": "https://uno.es/media/com_eventbooking/reglamentoenlogsecorre%20027.pdf",
@@ -17864,7 +17859,7 @@
    "official": true,
    "url": "https://mmp.atletaspopularesdeplasencia.com/?p=2045",
    "addedAt": "2026-10-26",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "nosite": false,
    "regulation": "https://drive.google.com/file/d/1Wr-pi-XEm4un3YDUhSX6EiRyYL8VXT0G/view?usp=sharing",
    "regResolved": "2026-12-29",
@@ -17902,7 +17897,7 @@
    "official": true,
    "url": "https://inscripciones.runvasport.es/inscripcion/media-maraton-toro-2027/",
    "addedAt": "2026-11-04",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "regulation": "https://inscripciones.runvasport.es/inscripcion/media-maraton-toro-2027/reglamento/",
@@ -17943,7 +17938,7 @@
    "alt": [
     "https://running.life/en/event/media-maraton-de-castello"
    ],
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-23",
    "kmRevisar": "",
    "checkedAt": "2027-01-01",
@@ -18012,7 +18007,7 @@
    "official": true,
    "url": "https://puentegenil.es/la-media-maraton-villa-de-puente-genil-2027-se-celebrara-el-31-de-enero/",
    "addedAt": "2026-10-26",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "nosite": false,
    "regulation": "https://puentegenil.es/la-media-maraton-villa-de-puente-genil-2027-se-celebrara-el-31-de-enero/",
    "regResolved": "2026-12-29",
@@ -18049,7 +18044,7 @@
    "official": true,
    "url": "https://sportmaniacs.com/es/services/inscription/xxxvi-carrera-popular-san-blas",
    "addedAt": "2026-12-11",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "signup": true,
@@ -19103,7 +19098,7 @@
    "official": true,
    "url": "https://sportmaniacs.com/es/services/inscription/cursa-xtrem-almenara-i-la-marxa-al-castell-2027",
    "addedAt": "2026-12-01",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "signup": true,
@@ -19499,7 +19494,7 @@
    "official": true,
    "url": "https://grupobrotons.com/event/x-carrera-por-parejas-el-campello-2027/",
    "addedAt": "2026-10-27",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "nosite": false,
    "banner": "https://grupobrotons.com/wp-content/uploads/2026/10/Mesa-de-trabajo-2.png",
    "bannerScore": 4,
@@ -19948,7 +19943,7 @@
    "official": true,
    "url": "https://www.chipserena.es/web-evento/14303-35a-media-maraton-internacional-badajoz-elvas",
    "addedAt": "2026-12-03",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "km": "21,097 km",
@@ -20077,7 +20072,7 @@
    "official": true,
    "url": "https://www.lineadesalida.net/carreras/vrutrail-cxm-2027",
    "addedAt": "2026-12-01",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-31",
    "cambio": {
     "t": "2026-12-01T11:12+00:00",
@@ -20155,7 +20150,7 @@
    "official": true,
    "url": "https://deportime.es/events/iv-carrera-popular-villa-de-canena-466/",
    "addedAt": "2026-11-07",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "km": "5 km",
@@ -20221,7 +20216,7 @@
    "official": true,
    "url": "https://cursesplaestany.cat/marxa-solidaria-serinya-mas-casadevall/",
    "addedAt": "2026-11-03",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2027-01-02",
    "cambio": {
     "t": "2026-11-03T03:55+00:00",
@@ -20264,7 +20259,7 @@
    "official": true,
    "url": "https://www.lineadesalida.net/carreras/animal-5k-y-10k-academia-general-del-aire-2027",
    "addedAt": "2026-11-03",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "alt": [
     "https://www.lineadesalida.net/carreras/animal-5k-y-10k-academia-general-del-aire-2027"
    ],
@@ -20307,7 +20302,7 @@
    "official": true,
    "url": "https://mediamaratondealicante.com/",
    "addedAt": "2026-11-03",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2027-01-02",
    "cambio": {
     "t": "2026-12-22T14:07+00:00",
@@ -20464,7 +20459,7 @@
    "official": true,
    "url": "https://www.alcanzatumeta.es/florarun-2027",
    "addedAt": "2026-11-23",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2026-11-23",
    "nosite": false,
    "regulation": "https://alcanzatumeta.es/uploads/Reglamento/69e567b2e98f26937e93bb3d782e5542b5379399b6df0562.pdf",
@@ -20497,7 +20492,7 @@
    "official": true,
    "url": "https://sportmaniacs.com/es/services/inscription/i-10k-coles-con-buche---arroyo-de-la-luz-2027",
    "addedAt": "2026-12-17",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2027-01-01",
    "inscripcionAt": "2027-01-02",
    "cambio": {
@@ -20577,7 +20572,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/urolako-trena-maratoia-21k-2027",
    "addedAt": "2026-11-03",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2027-01-02",
    "cambio": {
     "t": "2026-11-03T03:55+00:00",
@@ -20655,7 +20650,7 @@
    "official": true,
    "url": "https://sportmaniacs.com/en/services/inscription/arrigorriagako-xxvi-herri-krosa",
    "addedAt": "2026-11-03",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "alt": [
     "https://sportmaniacs.com/es/races/arrigorriagako-xxvi-herri-krosa"
    ],
@@ -20700,7 +20695,7 @@
    "official": true,
    "url": "https://sportmaniacs.com/es/services/inscription/carrera-10kfem-2027---dia-de-la-mujeriexcldeportista",
    "addedAt": "2026-11-05",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-20",
    "inscripcionAt": "2026-12-31",
    "cambio": {
@@ -20776,7 +20771,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-11-03",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2027-01-02",
    "cambio": {
     "t": "2026-11-03T03:55+00:00",
@@ -20879,7 +20874,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/xtrail-series-run-mataro-2027",
    "addedAt": "2026-11-03",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2027-01-02",
    "cambio": {
     "t": "2026-11-03T03:55+00:00",
@@ -20919,7 +20914,7 @@
    "official": true,
    "url": "https://in.njuko.com/5k-breakfast-run-20271778578402641",
    "addedAt": "2026-11-03",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2027-01-02",
    "cambio": {
     "t": "2026-11-03T03:55+00:00",
@@ -21539,7 +21534,7 @@
    "official": true,
    "url": "https://www.santquirzevalles.cat/temes/solidaritat-i-cooperacio/agenda/cursa-per-la-pau-i-antiracista",
    "addedAt": "2026-12-01",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-01",
    "cambio": {
     "t": "2026-12-01T11:12+00:00",
@@ -21660,7 +21655,7 @@
    "official": true,
    "url": "https://trcabrafeixet.com/bufavents.html",
    "addedAt": "2026-11-10",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "regResolved": "2026-12-31",
@@ -21669,7 +21664,7 @@
    "km": "21,097 km · 16 km · 12 km",
    "inscripcionAt": "2026-12-28",
    "cambio": {
-    "t": "2027-01-02T02:55+00:00",
+    "t": "2027-01-02T03:09+00:00",
     "c": [
      "route"
     ]
@@ -21840,9 +21835,9 @@
    "official": true,
    "url": "https://www.mitjaterrassa.org/",
    "addedAt": "2026-11-10",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "cambio": {
-    "t": "2027-01-02T02:55+00:00",
+    "t": "2027-01-02T03:09+00:00",
     "c": [
      "route"
     ]
@@ -21951,7 +21946,7 @@
    "official": true,
    "url": "https://inscripcionesdeportivas.timinglap.com/inscripcion/ix-villa-de-torrejon-10k-miguel-gomez/",
    "addedAt": "2026-12-01",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-31",
    "cambio": {
     "t": "2026-12-22T14:07+00:00",
@@ -22656,7 +22651,7 @@
    "official": true,
    "url": "https://eventos.e3pd.com/eventos/run-walk-illescas-2027/",
    "addedAt": "2026-12-03",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2026-12-03",
    "nosite": false,
    "regulation": "https://eventos.e3pd.com/assets/runwalk/reglamento-2027.pdf",
@@ -22690,10 +22685,10 @@
    "official": true,
    "url": "https://www.carrerapopularhortaleza.es/",
    "addedAt": "2026-12-18",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2027-01-02",
    "cambio": {
-    "t": "2027-01-02T02:55+00:00",
+    "t": "2027-01-02T03:09+00:00",
     "c": [
      "banner"
     ]
@@ -23047,7 +23042,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/xlii-zumaiako-herri-lasterketa",
    "addedAt": "2026-11-23",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2026-11-30",
    "nosite": false,
    "signup": true,
@@ -23089,7 +23084,7 @@
    "official": true,
    "url": "https://www.antenasolidaria.cat/",
    "addedAt": "2026-11-23",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "km": "23 km · 10 km · 7 km",
@@ -23160,7 +23155,7 @@
    "official": true,
    "url": "https://sportmaniacs.com/es/services/inscription/iii-marat-les-useres-43k",
    "addedAt": "2026-12-17",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2027-01-01",
    "inscripcionAt": "2027-01-02",
    "inscripcion": "abierta",
@@ -23199,7 +23194,7 @@
    "official": true,
    "url": "https://www.hj-crono.es/eventos/refugis-de-pedra-2027",
    "addedAt": "2026-11-23",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "nosite": false,
    "km": "42,195 km · 27 km · 14 km",
@@ -23404,9 +23399,9 @@
    "official": true,
    "url": "https://mediamaratonzaragoza.com/",
    "addedAt": "2026-11-24",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "cambio": {
-    "t": "2027-01-02T02:55+00:00",
+    "t": "2027-01-02T03:09+00:00",
     "c": [
      "route"
     ]
@@ -23443,7 +23438,7 @@
    "official": true,
    "url": "https://intercampus.uc3m.es/",
    "addedAt": "2026-11-24",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "alt": [
     "https://runedia.mundodeportivo.com/carrera/27-carrera-intercampus-5k-2027/202710086/",
     "https://runedia.mundodeportivo.com/carrera/27-carrera-intercampus-10k-2027/202710085/"
@@ -23646,7 +23641,7 @@
    "official": true,
    "url": "https://www.lamitjaderams.cat/",
    "addedAt": "2026-12-01",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-01",
    "cambio": {
     "t": "2026-12-25T02:45+00:00",
@@ -24289,7 +24284,7 @@
    "official": true,
    "url": "https://fartlecksport.com/10k-5k-fraga-memorial-joaquin-calucho/",
    "addedAt": "2026-12-01",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "alt": [
     "https://runedia.mundodeportivo.com/carrera/xvi-5k-10k-fraga-memorial-joaquin-calucho-2027/202710059/"
    ],
@@ -24329,7 +24324,7 @@
    "official": true,
    "url": "https://www.inscripcions.cat/caminsdefusta2027/",
    "addedAt": "2026-12-03",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "checkedAt": "2027-01-01",
    "km": "21,097 km · 12 km · 8 km",
    "mediaChecked": "2027-01-02",
@@ -24368,7 +24363,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/zubiripamplona27",
    "addedAt": "2026-12-01",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-31",
    "cambio": {
     "t": "2026-12-01T11:12+00:00",
@@ -24405,7 +24400,7 @@
    "official": true,
    "url": "https://web.rockthesport.com/es/event/llanera-race",
    "addedAt": "2026-12-01",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-31",
    "cambio": {
     "t": "2026-12-01T11:12+00:00",
@@ -24449,7 +24444,7 @@
    "official": true,
    "url": "https://marathonmallorca.es/",
    "addedAt": "2026-12-01",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2026-12-31",
    "cambio": {
     "t": "2026-12-16T03:08+00:00",
@@ -25241,7 +25236,7 @@
    "official": false,
    "url": "",
    "addedAt": "2026-12-18",
-   "revisada": "2027-01-02T02:55+00:00",
+   "revisada": "2027-01-02T03:09+00:00",
    "mediaChecked": "2027-01-02",
    "cambio": {
     "t": "2026-12-20T14:07+00:00",
@@ -27012,7 +27007,7 @@
   }
  ],
  "lastRun": {
-  "at": "2027-01-02T03:09:33+00:00",
+  "at": "2027-01-02T03:24:16+00:00",
   "added": [],
   "updated": {
    "la-bufavents-2027-0228": [
@@ -27070,9 +27065,6 @@
     "inscripcion"
    ],
    "torunos-running-series-2027-0110": [
-    "inscripcion"
-   ],
-   "carrera-urbana-internacional-noche-de-san-anton-2027-0116": [
     "inscripcion"
    ]
   },
